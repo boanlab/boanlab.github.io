@@ -43,7 +43,7 @@
   </ul>
   </div>
   <div><div class="head"><h2>{% include t.html ko="소식" en="News" %}</h2><a class="more" href="{{ '/awards/' | relative_url }}">{% include t.html ko="전체 수상 보기" en="All Awards" %}</a></div>
-  <ul class="news">{% for n in site.data.news limit:6 %}<li><time datetime="{{ n.date }}">{{ n.date }}</time><div>{% include t.html ko=n.text en=n.text_en %}</div></li>{% endfor %}</ul></div>
+  <ul class="news">{% for n in site.data.news limit:9 %}<li><time datetime="{{ n.date }}">{{ n.date }}</time><div>{% include t.html ko=n.text en=n.text_en %}</div></li>{% endfor %}</ul></div>
 </div></section>
 
 <section class="final"><div class="wrap">
