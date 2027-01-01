@@ -40,6 +40,7 @@
     });
     var lb = document.getElementById('langbtn');
     if (lb) lb.textContent = en ? '한국어' : 'EN';
+    if (window.phrase) window.phrase();
   }
 
   applyLang();

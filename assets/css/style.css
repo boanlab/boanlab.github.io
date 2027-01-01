@@ -224,3 +224,6 @@ h3,.hero .sub,.band .sub,.title p,.cards p,.news li,.photos p,.pub p,.rows p,.by
 .more-feats{margin-top:44px}
 .uses{margin-top:20px}.uses li{grid-template-columns:minmax(0,1fr) minmax(0,1.7fr) 120px;align-items:center;gap:6px 28px}.uses p{margin:0}.uses .more{justify-self:start}.btns+.note{margin-top:20px}@media(max-width:820px){.uses li{grid-template-columns:minmax(0,1fr)}.uses .more{justify-self:start}}
 .pub h3,.rows h3{font-size:var(--fs-body)}.btn,.more{font-size:var(--fs-sm)}.logo.word small{font-size:var(--fs-xs)}
+.ph{display:inline-block;text-wrap:balance}
+h1,h2,h3,p,li,dd,.news div{text-wrap:balance}.fold>p,.topic p,.prose>p{text-wrap:pretty}
+.ph-mark.ph-mark.ph-mark::after{content:none}.ph-arrow{font-style:normal;font-weight:400;font-size:var(--fs-xs);color:var(--faint)}

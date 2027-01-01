@@ -578,3 +578,5 @@
   footer{padding:36px 0 20px}.fbot{margin-top:24px;padding-top:14px}.fgrid a{padding:3px 0}.fgrid h4{text-transform:none;letter-spacing:.06em}
   @media (max-width:680px){.nav .right .labbtn{display:none}}
   @media (max-width:400px){.nav .right{gap:6px}.themebtn,.menubtn{padding:0 9px}}
+  .ph{display:inline-block;text-wrap:balance}
+  h1,h2,h3,p,li,dd,.tt,.desc,.l,.sub,.fitem span{text-wrap:balance}

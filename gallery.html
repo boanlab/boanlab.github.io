@@ -8,5 +8,5 @@ permalink: /gallery/
 description: Photos from BoanLab conferences, awards, and lectures.
 ---
 <ul class="wrap sec photos">
-{% for g in site.data.gallery %}<li><a href="{{ '/assets/img/gallery/' | append: g.image | relative_url }}"><img loading="lazy" src="{{ '/assets/img/gallery/' | append: g.image | relative_url }}" alt="{{ g.caption | escape }}"></a><p>{% include t.html ko=g.caption en=g.caption_en %}</p></li>{% endfor %}
+{% for g in site.data.gallery %}<li><a href="{{ '/assets/img/gallery/' | append: g.image | relative_url }}"><img loading="lazy" src="{{ '/assets/img/gallery/' | append: g.image | relative_url }}" alt="{{ g.caption | escape }}"></a>{% assign cko = g.caption | replace: '남재현 ', '남재현<br>' | replace: ' (', '<br>(' %}{% assign cen = g.caption_en | replace: ' (', '<br>(' %}<p>{% include t.html ko=cko en=cen %}</p></li>{% endfor %}
 </ul>

@@ -1,31 +1,31 @@
 # 새 소식은 맨 위에 추가하세요.
 - date: 2026-12
-  text: "CryptoFlex 논문, 'IEEE INFOCOM 2027' 채택"
+  text: "CryptoFlex 논문, IEEE INFOCOM 2027 채택"
   text_en: "CryptoFlex accepted to IEEE INFOCOM 2027"
 - date: 2026-11
-  text: "한국정보처리학회가 주관한 'Annual Conference of KIPS (ACK) 2026'에서 우수논문상 2건, 은상, 동상 수상"
-  text_en: "Two Outstanding Paper Awards, a Silver Prize, and a Bronze Prize at the Annual Conference of KIPS (ACK) 2026"
+  text: "한국정보처리학회 ACK 2026에서 우수논문상 2건, 은상, 동상 수상"
+  text_en: "Two Outstanding Paper Awards, a Silver Prize, and a Bronze Prize at KIPS ACK 2026"
 - date: 2026-06
-  text: "한국정보과학회가 주관한 'Korea Computer Congress (KCC) 2026'에서 우수발표논문상 수상"
-  text_en: "Outstanding Presentation Award at the Korea Computer Congress (KCC) 2026, hosted by KIISE"
+  text: "한국정보과학회 KCC 2026에서 우수발표논문상 수상"
+  text_en: "Outstanding Presentation Award at KIISE KCC 2026"
 - date: 2026-05
-  text: "RDNet 논문, 일본 도쿄에서 열린 'IEEE INFOCOM 2026'에서 발표"
+  text: "RDNet 논문, IEEE INFOCOM 2026 발표 (일본 도쿄)"
   text_en: "RDNet presented at IEEE INFOCOM 2026 in Tokyo, Japan"
 - date: 2026-05
-  text: "HybridMesh 논문, 미국 렌턴에서 열린 'USENIX NSDI 2026'에서 발표"
+  text: "HybridMesh 논문, USENIX NSDI 2026 발표 (미국 렌턴)"
   text_en: "HybridMesh presented at USENIX NSDI 2026 in Renton, WA, USA"
 - date: 2026-04
-  text: "과학기술정보통신부(IITP) GPU 자원 분할 및 공유 기술 개발 과제 시작 (연구책임자)"
-  text_en: "Started a Ministry of Science and ICT (IITP) project on GPU partitioning and sharing, as principal investigator"
+  text: "과학기술정보통신부(IITP) 과제 시작, GPU 자원 분할 및 공유 기술 개발"
+  text_en: "Started an IITP project on GPU partitioning and sharing"
 - date: 2025-12
-  text: "한국정보보호학회가 주관한 'MobiSec 2025'에서 Best Poster Award 수상"
-  text_en: "Best Poster Award at MobiSec 2025, hosted by KIISC"
+  text: "한국정보보호학회 MobiSec 2025에서 Best Poster Award 수상"
+  text_en: "Best Poster Award at KIISC MobiSec 2025"
 - date: 2025-11
-  text: "한국정보처리학회가 주관한 'Annual Conference of KIPS (ACK) 2025'에서 한국지능정보사회진흥원(NIA) 원장상 수상"
-  text_en: "President Award of the National Information Society Agency (NIA) at the Annual Conference of KIPS (ACK) 2025"
+  text: "한국정보처리학회 ACK 2025에서 한국지능정보사회진흥원(NIA) 원장상 수상"
+  text_en: "President Award of NIA at KIPS ACK 2025"
 - date: 2025-10
-  text: "한국통신학회가 주관한 'International Conference on ICT Convergence (ICTC) 2025'에서 Best Paper Award 수상"
-  text_en: "Best Paper Award at the International Conference on ICT Convergence (ICTC) 2025, hosted by KICS"
+  text: "한국통신학회 ICTC 2025에서 Best Paper Award 수상"
+  text_en: "Best Paper Award at KICS ICTC 2025"
 - date: 2025-05
   text: "한국정보처리학회가 주관한 'Annual Symposium of KIPS (ASK) 2025'에서 한국전자통신연구원(ETRI) 원장상 수상"
   text_en: "President Award of the Electronics and Telecommunications Research Institute (ETRI) at the Annual Symposium of KIPS (ASK) 2025"
