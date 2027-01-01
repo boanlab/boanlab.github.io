@@ -8,5 +8,5 @@ permalink: /awards/
 description: Awards received by BoanLab members.
 ---
 <div class="wrap sec">
-{% for y in site.data.awards %}<section class="group"><h2>{{ y.year }}</h2><ul class="rows">{% for a in y.items %}<li><div><h3>{% include t.html ko=a.award en=a.award_en %}</h3><p lang="ko">{{ a.people }}</p></div><p>{% include t.html ko=a.event en=a.event_en %}</p></li>{% endfor %}</ul></section>{% endfor %}
+{% for y in site.data.awards %}<section class="group byyear"><h2>{{ y.year }}</h2><ul class="rows">{% for a in y.items %}<li><div><h3>{% include t.html ko=a.award en=a.award_en %}</h3><p lang="ko">{{ a.people }}</p></div><p>{% include t.html ko=a.event en=a.event_en %}</p></li>{% endfor %}</ul></section>{% endfor %}
 </div>

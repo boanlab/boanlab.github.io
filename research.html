@@ -9,7 +9,7 @@ title_ko: 연구
 permalink: /research/
 description: Container runtime security, attack surface reduction, secure cloud infrastructure, cryptographic agility, and AI security research at BoanLab.
 ---
-<nav class="jump wrap" aria-label="Research topics">{% for r in site.data.research %}<a href="#{{ r.id }}">{% include t.html ko=r.title_ko en=r.title %}</a>{% endfor %}</nav>
+<nav class="jump wrap" id="tabs" aria-label="Research topics">{% for r in site.data.research %}<a href="#{{ r.id }}">{% include t.html ko=r.title_ko en=r.title %}</a>{% endfor %}</nav>
 <div class="wrap sec">
 {% for r in site.data.research %}<section class="topic" id="{{ r.id }}">
   <h2>{% include t.html ko=r.title_ko en=r.title %}</h2>

@@ -42,7 +42,8 @@ See the [publication list](/publications/).
   - Advisor: KyoungSoo Park
 - **B.S. in Computer Science and Engineering**, Sogang University, Seoul, Korea
 
-## Experience
+<details class="fold" markdown="1">
+<summary>Experience</summary>
 
 - **Principal Scientist, AccuKnox** (Jul 2020 – Aug 2022)
   - Lead of a CNCF project, KubeArmor, for cloud-native runtime security enforcement
@@ -66,7 +67,10 @@ See the [publication list](/publications/).
   - Design and implementation of a composable SDN operating system for multiple purposes
   - Supervisor: Phillip Porras
 
-## Honors and awards
+</details>
+
+<details class="fold" markdown="1">
+<summary>Honors and awards</summary>
 
 - **President Award of National Information Society Agency (NIA)** (Nov 2025)
   - Best paper at Annual Conference of Korea Information Processing Society (KIPS) 2025
@@ -90,6 +94,9 @@ See the [publication list](/publications/).
 - **Ministry Award of the Interior, Korea** (Dec 2015)
   - Best paper at Conference on Information Security and Cryptology Winter 2015
   - Ministry of the Interior, Republic of Korea
+
+</details>
+
 </div>
 <div class="ko" lang="ko" markdown="1">
 
@@ -113,7 +120,8 @@ See the [publication list](/publications/).
   - 지도교수: 박경수
 - **학사, 컴퓨터공학**, 서강대학교
 
-## 경력
+<details class="fold" markdown="1">
+<summary>경력</summary>
 
 - **Principal Scientist, AccuKnox** (2020.07 – 2022.08)
   - 클라우드 네이티브 런타임 보안을 위한 CNCF 프로젝트 KubeArmor 총괄
@@ -137,7 +145,10 @@ See the [publication list](/publications/).
   - 다목적 조합형 SDN 운영체제 설계 및 구현
   - 지도: Phillip Porras
 
-## 수상
+</details>
+
+<details class="fold" markdown="1">
+<summary>수상</summary>
 
 - **한국지능정보사회진흥원(NIA) 원장상** (2025.11)
   - 한국정보처리학회 ACK 2025 우수 논문
@@ -161,5 +172,8 @@ See the [publication list](/publications/).
 - **행정자치부 장관상** (2015.12)
   - 한국정보보호학회 동계학술대회 2015 최우수논문
   - 행정자치부
+
+</details>
+
 </div>
 </div>

@@ -25,6 +25,13 @@ menu.addEventListener('click', () => {
 const filter = document.getElementById('filter');
 if (filter) {
   const pubs = [...document.querySelectorAll('.pub')].map(el => ({ el, text: el.textContent.toLowerCase() }));
+  const years = [...document.querySelectorAll('.year')];
+  for (const year of years) {
+    year.dataset.open = year.open;
+    year.querySelector('summary').addEventListener('click', () => { if (!filter.q.value.trim()) year.dataset.open = !year.open; });
+  }
+  const pick = { '#international': 'intl', '#domestic': 'dom' }[location.hash];
+  if (pick) filter.querySelector(`[value=${pick}]`).checked = true;
   const apply = () => {
     const words = filter.q.value.toLowerCase().split(/\s+/).filter(Boolean);
     const scope = filter.scope.value;
@@ -35,6 +42,7 @@ if (filter) {
       shown += ok;
     }
     for (const box of document.querySelectorAll('.year, .set')) box.hidden = !box.querySelector('.pub:not([hidden])');
+    for (const year of years) year.open = words.length ? true : year.dataset.open === 'true';
     document.getElementById('count').textContent = root.lang === 'en'
       ? (shown ? `${shown} publications` : 'No publications match.')
       : (shown ? `논문 ${shown}편` : '일치하는 논문이 없습니다.');
@@ -44,4 +52,25 @@ if (filter) {
   filter.addEventListener('input', apply);
   filter.addEventListener('submit', e => e.preventDefault());
   apply();
+}
+
+const tabs = document.getElementById('tabs');
+if (tabs) {
+  const links = [...tabs.querySelectorAll('a')];
+  const show = () => {
+    const on = links.find(a => a.hash === location.hash) || links[0];
+    for (const a of links) {
+      if (a === on) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+      document.querySelector(a.hash).hidden = a !== on;
+    }
+  };
+  tabs.addEventListener('click', e => {
+    const a = e.target.closest('a');
+    if (!a) return;
+    e.preventDefault();
+    history.replaceState(null, '', a.hash);
+    show();
+  });
+  addEventListener('hashchange', show);
+  show();
 }

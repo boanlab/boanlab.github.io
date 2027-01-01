@@ -33,19 +33,29 @@ description: 단국대학교 학생들이 가상머신과 쿠버네티스 클러
 
 ## {% include t.html ko="주요 기능" en="Key features" %}
 
-### {% include t.html ko="클라우드 리소스를 활용하여 자유롭게 가상머신 생성 및 관리" en="Create and manage virtual machines freely" %}
+<details class="fold" markdown="1">
+<summary>{% include t.html ko="클라우드 리소스를 활용하여 자유롭게 가상머신 생성 및 관리" en="Create and manage virtual machines freely" %}</summary>
+
 - {% include t.html ko="주어진 자원 (쿼터) 내에서 개별 가상머신에 대한 CPU, 메모리, 디스크 등 자원을 유연하게 할당 가능" en="Flexibly assign CPU, memory, and disk to each virtual machine within your quota" %}
 - {% include t.html ko="개별 가상머신에 대해서 웹 기반 콘솔을 비롯하여 SSH 등의 원격 접속 가능" en="Connect to each virtual machine through a web console or remotely over SSH" %}
 
 ![가상머신 관리 대시보드와 콘솔 화면](/assets/img/solid/console.webp)
 
-### {% include t.html ko="다양한 운영체제 및 스펙 제공" en="Choice of operating systems and specs" %}
+</details>
+
+<details class="fold" markdown="1">
+<summary>{% include t.html ko="다양한 운영체제 및 스펙 제공" en="Choice of operating systems and specs" %}</summary>
+
 - {% include t.html ko="사용자별 할당된 리소스 범위 내에서 자율적인 가상머신 생성 및 관리" en="Create and manage virtual machines on your own within your assigned resources" %}
 - {% include t.html ko="용도에 맞는 운영체제 이미지와 스펙을 선택하여 가상머신을 생성" en="Pick the operating system image and spec that suit your purpose" %}
 
 ![운영체제 이미지와 스펙 선택 화면](/assets/img/solid/template.webp)
 
-### {% include t.html ko="다른 사용자의 가상머신과 통신 가능한 IP 주소 할당" en="IP addresses reachable from other users' virtual machines" %}
+</details>
+
+<details class="fold" markdown="1">
+<summary>{% include t.html ko="다른 사용자의 가상머신과 통신 가능한 IP 주소 할당" en="IP addresses reachable from other users' virtual machines" %}</summary>
+
 - {% include t.html ko="캡스톤, 팀프로젝트 등에서 활용" en="Useful for capstone and team projects" %}
 - {% include t.html ko="물론, Private Network 구성 및 개별 IP 관리도 가능" en="Private networks and individual IP management are also supported" %}
 
@@ -53,23 +63,37 @@ description: 단국대학교 학생들이 가상머신과 쿠버네티스 클러
 
 ![Private Network 구성 화면](/assets/img/solid/network-private.webp)
 
+</details>
+
 ## {% include t.html ko="활용 예시" en="Use cases" %}
 
-### {% include t.html ko="C, C++, Python, Java 등의 프로그래밍 언어 실습 환경 제공" en="Practice programming in C, C++, Python, Java, and more" %}
+<details class="fold" markdown="1">
+<summary>{% include t.html ko="C, C++, Python, Java 등의 프로그래밍 언어 실습 환경 제공" en="Practice programming in C, C++, Python, Java, and more" %}</summary>
+
 - {% include t.html ko="안전하게 격리된 시스템에서의 커널 프로그래밍 실습" en="Kernel programming on a safely isolated system" %}
 - {% include t.html ko="웹, 소켓 프로그래밍 및 네트워크를 활용하는 애플리케이션 개발 실습" en="Web, socket, and networked application development" %}
 
 ![터미널에서의 프로그래밍 실습과 웹 서버 실행 화면](/assets/img/solid/languages.webp)
 
-### {% include t.html ko="자신의 개발 환경을 가상머신 내 구성" en="Your own development environment in a virtual machine" %}
+</details>
+
+<details class="fold" markdown="1">
+<summary>{% include t.html ko="자신의 개발 환경을 가상머신 내 구성" en="Your own development environment in a virtual machine" %}</summary>
+
 {% include t.html ko="웹 브라우저를 통해 편리하게 가상머신에 접속하여 사용 가능" en="Access your virtual machine conveniently from a web browser" %}
 
 ![브라우저에서 실행한 VSCode 화면](/assets/img/solid/vscode.webp)
 
-### {% include t.html ko="가상머신 내 Jupyter Notebook을 구성" en="Jupyter Notebook in a virtual machine" %}
+</details>
+
+<details class="fold" markdown="1">
+<summary>{% include t.html ko="가상머신 내 Jupyter Notebook을 구성" en="Jupyter Notebook in a virtual machine" %}</summary>
+
 {% include t.html ko="Pandas, matplotlib과 같은 데이터 분석 프로그래밍 가능" en="Data analysis with tools such as Pandas and matplotlib" %}
 
 ![브라우저에서 실행한 Jupyter Notebook 화면](/assets/img/solid/jupyter.webp)
+
+</details>
 
 ## {% include t.html ko="SOLID Cloud 운영지원센터" en="SOLID Cloud support center" %}
 

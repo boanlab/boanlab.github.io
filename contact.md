@@ -21,7 +21,8 @@ description: BoanLab 대학원생 및 학부연구생 모집 안내
 
 <div class="ko" lang="ko" markdown="1">
 
-## 대학원생 모집 안내
+<details class="fold" markdown="1" open>
+<summary>대학원생 모집 안내</summary>
 
 BoanLab은 혁신적이고 실용적인 연구를 추구합니다. 이를 위해 여러 연구 기관 뿐만 아니라 기업들과도 긴밀한 협력을 유지하며, 클라우드 기반 기술을 활용하여 다양한 연구를 수행하고 있습니다. 이를 통해 상호 교류와 협업을 강화하고, 현재 산업과 사회의 문제를 해결하는 솔루션을 제공하는 것을 목표로 하고 있습니다.
 
@@ -50,7 +51,10 @@ BoanLab은 혁신적이고 실용적인 연구를 추구합니다. 이를 위해
 ### 장학 제도
 학생들의 원활한 학업 지원 위해 대학원 입학생에게 다양한 장학 제도를 운영하고 있으니 문의바랍니다.
 
-## 학부연구생 모집 안내
+</details>
+
+<details class="fold" markdown="1">
+<summary>학부연구생 모집 안내</summary>
 
 학생들의 원활한 학업 지원 위해 대학원 입학생에게 다양한 장학 제도를 운영하고 있으니 문의바랍니다.
 
@@ -62,10 +66,13 @@ BoanLab은 혁신적이고 실용적인 연구를 추구합니다. 이를 위해
 ### 급여 정책
 학부연구생 및 인턴의 경우 기본적으로 급여를 미지급 하지만, 연구개발 활동에 참여하는 경우 일정 수준 지급
 
+</details>
+
 </div>
 <div class="en" lang="en" markdown="1">
 
-## Graduate students
+<details class="fold" markdown="1" open>
+<summary>Graduate students</summary>
 
 BoanLab pursues innovative and practical research. We work closely with research institutes as well as companies, and carry out a wide range of research using cloud technologies. Through this exchange and collaboration, we aim to provide solutions to problems that industry and society face today.
 
@@ -94,7 +101,10 @@ Stipends for graduate students are set individually through a meeting each semes
 ### Scholarships
 Various scholarships are available to support incoming graduate students. Please contact us for details.
 
-## Undergraduate researchers
+</details>
+
+<details class="fold" markdown="1">
+<summary>Undergraduate researchers</summary>
 
 Various scholarships are available to support incoming graduate students. Please contact us for details.
 
@@ -105,6 +115,8 @@ Send a CV and personal statement in any format by e-mail. We will then arrange a
 
 ### Stipend
 Undergraduate researchers and interns are unpaid by default, but those who take part in R&D receive a certain level of pay.
+
+</details>
 
 </div>
 </div>
