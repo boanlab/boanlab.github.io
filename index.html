@@ -24,15 +24,7 @@
     </div>
   </div>
 </div>
-{% assign intl = 0 %}{% for y in site.data.publications_international %}{% assign intl = intl | plus: y.items.size %}{% endfor %}
-{% assign dom = 0 %}{% for y in site.data.publications_domestic %}{% assign dom = dom | plus: y.items.size %}{% endfor %}
-{% assign aw = 0 %}{% for y in site.data.awards %}{% assign aw = aw | plus: y.items.size %}{% endfor %}
-<div class="wrap"><ul class="stats">
-  <li><a href="{{ '/publications/#international' | relative_url }}"><b>{{ intl }}</b>{% include t.html ko="국제 논문" en="International publications" %}</a></li>
-  <li><a href="{{ '/publications/#domestic' | relative_url }}"><b>{{ dom }}</b>{% include t.html ko="국내 논문" en="Domestic publications" %}</a></li>
-  <li><a href="{{ '/awards/' | relative_url }}"><b>{{ aw }}</b>{% include t.html ko="수상" en="Awards" %}</a></li>
-  <li><a href="{{ '/projects/' | relative_url }}"><b>{{ site.data.projects[0].items.size }}</b>{% include t.html ko="진행 중인 과제" en="Ongoing projects" %}</a></li>
-</ul></div></section>
+</section>
 
 <section class="band"><div class="wrap">
   <p class="eyebrow">Why BoanLab</p>
