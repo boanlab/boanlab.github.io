@@ -11,7 +11,7 @@ description: BoanLab 대학원생 및 학부연구생 모집 안내
 ---
 <div class="wrap sec prose" markdown="1">
 
-<p class="btns"><a class="btn" href="mailto:boan@boanlab.com">boan@boanlab.com</a> <a class="btn line" href="https://boan.link/join">{% include t.html ko="학부연구생 지원" en="Apply as an undergraduate researcher" %}</a></p>
+<p class="btns"><a class="btn" href="mailto:boan@boanlab.com">boan@boanlab.com</a></p>
 
 <h2>{% include t.html ko="우리가 보는 다섯 가지" en="Who we look for" %}</h2>
 <ul class="traits"><li><b>{% include t.html ko="스스로 시작하는 사람" en="Self starters" %}</b><span>{% include t.html ko="할 일을 정해 주기를 기다리지 않습니다." en="You don’t wait to be told what to do." %}</span></li><li><b>{% include t.html ko="스스로 배우는 사람" en="Self learners" %}</b><span>{% include t.html ko="물어보면 알려 주지만, 파고드는 건 본인 몫입니다." en="We’ll coach you, but the digging is yours." %}</span></li><li><b>{% include t.html ko="근본부터 따지는 사람" en="Clear thinkers" %}</b><span>{% include t.html ko="겉을 덮지 않고 바닥까지 내려가 풉니다." en="You go to the bottom of a problem, not around it." %}</span></li><li><b>{% include t.html ko="분명하게 말하는 사람" en="Clear communicators" %}</b><span>{% include t.html ko="떨어져 일할 때가 많아, 말과 글이 분명해야 합니다." en="We often work apart, so words have to be clear." %}</span></li><li><b>{% include t.html ko="함께 일하는 사람" en="Team players" %}</b><span>{% include t.html ko="생각이 다른 동료와도 끝까지 같이 갑니다." en="You keep going with people who think differently." %}</span></li></ul>
