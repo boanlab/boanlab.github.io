@@ -45,7 +45,6 @@ BoanLab은 리눅스(서버) 활용 능력과 소프트웨어 개발 능력을 �
 
 - 학부 인턴에서 대학원으로 입학할 경우 입학 전 급여 산정 (박사과정 1년 단위, 석사과정 1학기 단위)
 - 인턴 과정 없이 바로 입학한 경우, 1~2달의 수습 기간 이후 급여 산정 (박사과정 1년 단위, 석사과정 1학기 단위)
-- 연구개발 참여에 큰 문제가 없다면 규정 내 최대인건비 (석사 월220, 박사 월300) 지급 예정
 - 연구 성과에 따라 상당 수준의 인센티브 지급 가능
 
 ### 장학 제도
@@ -95,7 +94,6 @@ Stipends for graduate students are set individually through a meeting each semes
 
 - If you join as a graduate student after an undergraduate internship, your stipend is set before admission (yearly for Ph.D., per semester for master's students)
 - If you join without an internship, it is set after a 1–2 month probation period (yearly for Ph.D., per semester for master's students)
-- If there are no major issues with your participation in R&D, we plan to pay the maximum allowed by regulation (KRW 2.2 million per month for master's, KRW 3 million per month for Ph.D. students)
 - Substantial incentives are possible depending on research results
 
 ### Scholarships
