@@ -199,3 +199,9 @@ h3,.hero .sub,.band .sub,.title p,.cards p,.news li,.photos p,.pub p,.rows p,.by
 .note{margin-top:8px;color:var(--soft);font-size:.95rem}
 .tools button{white-space:nowrap}
 @media(max-width:400px){.tools{gap:6px}.tools button{padding:0 9px}.logo img{width:118px}}
+
+/* SOLID Cloud: 상단 버튼, 좁은 화면에서는 메뉴 안에 표시 */
+.tools .sc{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;font-size:.9rem;font-weight:650;color:var(--ink);text-decoration:none;white-space:nowrap;border:1px solid var(--line2)}
+.tools .sc:hover{border-color:var(--ink)}.tools .sc[aria-current]{border-color:var(--accent)}
+#nav .sc-menu{display:none}
+@media(max-width:560px){.tools .sc{display:none}#nav .sc-menu{display:flex}}
