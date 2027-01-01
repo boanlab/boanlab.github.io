@@ -21,7 +21,7 @@
   function set(k,v){ try { localStorage.setItem(k,v); } catch(e) {} }
 
   /* ---- 언어 ---- */
-  var LANG = (get('kz-lang') === 'en') ? 'en' : 'ko';
+  var LANG = get('lang') || ((navigator.language || 'ko').indexOf('ko') === 0 ? 'ko' : 'en');
 
   function applyLang(){
     var en = (LANG === 'en');
@@ -39,7 +39,7 @@
       el.setAttribute('title', en ? el.getAttribute('data-en-title') : el.getAttribute('data-ko-title'));
     });
     var lb = document.getElementById('langbtn');
-    if (lb) lb.textContent = en ? '한' : 'EN';
+    if (lb) lb.textContent = en ? '한국어' : 'EN';
   }
 
   applyLang();
@@ -47,7 +47,7 @@
   var langbtn = document.getElementById('langbtn');
   if (langbtn) langbtn.addEventListener('click', function(){
     LANG = (LANG === 'en') ? 'ko' : 'en';
-    set('kz-lang', LANG);
+    set('lang', LANG);
     applyLang();
     [].forEach.call(document.querySelectorAll('.reveal'), function(e){ e.classList.add('in'); });
   });
@@ -59,7 +59,7 @@
     if (!c) c = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
     var next = (c === 'dark') ? 'light' : 'dark';
     r.setAttribute('data-theme', next);
-    set('kz-theme', next);
+    set('theme', next);
   });
 
   /* ---- 상단 드롭다운 (마우스는 CSS hover, 터치·키보드는 아래 토글) ---- */
@@ -102,14 +102,13 @@
       mobilemenu.classList.toggle('open', open);
       menubtn.setAttribute('aria-expanded', open ? 'true' : 'false');
       menubtn.setAttribute('aria-label', open ? '메뉴 닫기' : '메뉴 열기');
-      menubtn.textContent = open ? '✕' : '☰';
     }
     menubtn.addEventListener('click', function(){ setMenu(!mobilemenu.classList.contains('open')); });
     document.addEventListener('keydown', function(e){
       if (e.key === 'Escape' && mobilemenu.classList.contains('open')) { setMenu(false); menubtn.focus(); }
     });
     window.addEventListener('resize', function(){
-      if (window.innerWidth > 920 && mobilemenu.classList.contains('open')) setMenu(false);
+      if (window.innerWidth > 1040 && mobilemenu.classList.contains('open')) setMenu(false);
     });
   }
 

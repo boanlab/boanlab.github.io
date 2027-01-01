@@ -3,28 +3,28 @@
 :root{--fs-display:clamp(2.2rem,5.2vw,3.625rem);--fs-h1:clamp(1.9rem,4.2vw,2.75rem);--fs-h2:clamp(1.45rem,2.7vw,1.875rem);--fs-title:1.25rem;--fs-h3:1.125rem;--fs-body:1rem;--fs-sm:.9375rem;--fs-xs:.8125rem}
 :root{
     --bg:#EFF1F4; --paper:#FFFFFF; --panel:#F5F6F8; --panel-2:#E7EAEE;
-    --ink:#0E1113; --muted:#535A61; --faint:#8A9299;
-    --line:#E5E7EA; --line-2:#CCD1D6;
-    --cloud:#2F5FC7; --ai:#1C8A6B; --accent:#E5492B; --crypto:#5B54C9;
+    --ink:#0E1113; --muted:#535A61; --faint:#666E76;
+    --line:#DFE2E6; --line-2:#C6CCD2;
+    --cloud:#2F5FC7; --ai:#18785D; --accent:#E5492B; --crypto:#5B54C9;
     --cloud-wash:rgba(47,95,199,.09); --ai-wash:rgba(28,138,107,.10); --accent-wash:rgba(229,73,43,.09);
     --sans:"Pretendard",system-ui,-apple-system,"Segoe UI",Roboto,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;
     --mono:ui-monospace,"SF Mono","JetBrains Mono",Menlo,"Cascadia Code",Consolas,monospace;
   }
   @media (prefers-color-scheme:dark){
     :root{
-      --bg:#0A0C10; --paper:#13171E; --panel:#191F27; --panel-2:#20272F; --ink:#EEF1F5; --muted:#ABB4BF; --faint:#7E8994;
-      --line:#1B2027; --line-2:#2A313A; --cloud:#5E8DF0; --ai:#3CBB8E; --accent:#FF6A4D; --crypto:#9B93F5;
+      --bg:#0A0C10; --paper:#13171E; --panel:#191F27; --panel-2:#20272F; --ink:#EEF1F5; --muted:#ABB4BF; --faint:#8A95A1;
+      --line:#20262E; --line-2:#343C46; --cloud:#7BA3F5; --ai:#3CBB8E; --accent:#FF6A4D; --crypto:#9B93F5;
       --cloud-wash:rgba(94,141,240,.12); --ai-wash:rgba(60,187,142,.11); --accent-wash:rgba(255,106,77,.12);
     }
   }
   :root[data-theme="light"]{
-    --bg:#EFF1F4; --paper:#FFFFFF; --panel:#F5F6F8; --panel-2:#E7EAEE; --ink:#0E1113; --muted:#535A61; --faint:#8A9299;
-    --line:#E5E7EA; --line-2:#CCD1D6; --cloud:#2F5FC7; --ai:#1C8A6B; --accent:#E5492B; --crypto:#5B54C9;
+    --bg:#EFF1F4; --paper:#FFFFFF; --panel:#F5F6F8; --panel-2:#E7EAEE; --ink:#0E1113; --muted:#535A61; --faint:#666E76;
+    --line:#DFE2E6; --line-2:#C6CCD2; --cloud:#2F5FC7; --ai:#18785D; --accent:#E5492B; --crypto:#5B54C9;
     --cloud-wash:rgba(47,95,199,.09); --ai-wash:rgba(28,138,107,.10); --accent-wash:rgba(229,73,43,.09);
   }
   :root[data-theme="dark"]{
-    --bg:#0A0C10; --paper:#13171E; --panel:#191F27; --panel-2:#20272F; --ink:#EEF1F5; --muted:#ABB4BF; --faint:#7E8994;
-    --line:#1B2027; --line-2:#2A313A; --cloud:#5E8DF0; --ai:#3CBB8E; --accent:#FF6A4D; --crypto:#9B93F5;
+    --bg:#0A0C10; --paper:#13171E; --panel:#191F27; --panel-2:#20272F; --ink:#EEF1F5; --muted:#ABB4BF; --faint:#8A95A1;
+    --line:#20262E; --line-2:#343C46; --cloud:#7BA3F5; --ai:#3CBB8E; --accent:#FF6A4D; --crypto:#9B93F5;
     --cloud-wash:rgba(94,141,240,.12); --ai-wash:rgba(60,187,142,.11); --accent-wash:rgba(255,106,77,.12);
   }
 
@@ -66,7 +66,7 @@
   .nav .right{margin-left:auto;display:flex;align-items:center;gap:12px}
   .themebtn{font-family:var(--mono);font-size:var(--fs-xs);color:var(--muted);background:transparent;border:1px solid var(--line-2);padding:7px 10px;cursor:pointer}
   .themebtn:hover{color:var(--ink);border-color:var(--ink)}
-  @media (max-width:920px){.nav .inner nav{display:none}}
+  @media (max-width:1040px){.nav .inner nav{display:none}}
 
   .page{display:none}
   .page.active{display:block}
@@ -397,7 +397,7 @@
   /* 모바일 메뉴 (920px 이하) */
   .menubtn{display:none}
   .nav .mobilemenu{display:none}
-  @media (max-width:920px){
+  @media (max-width:1040px){
     .menubtn{display:inline-flex;align-items:center;justify-content:center;min-width:36px}
     .nav .mobilemenu.open{display:block;border-top:1px solid var(--line);background:var(--paper)}
     .mobilemenu a{display:block;padding:14px 28px;font-size:var(--fs-sm);color:var(--muted);border-bottom:1px solid var(--line)}
@@ -539,9 +539,8 @@
 
   /* BoanLab 홈페이지로 가는 버튼. 좁은 화면에서는 메뉴 안에 표시 */
   .labbtn{font-family:var(--sans);font-weight:650;color:var(--ink);text-decoration:none;white-space:nowrap;line-height:15px}
-  @media (min-width:921px) and (max-width:1060px){.nav .inner{gap:16px}.nav .inner nav{gap:15px;margin-left:0;white-space:nowrap}}
   .mobilemenu .mlab{display:none}
-  @media (max-width:520px){.nav .right .labbtn{display:none}.mobilemenu .mlab{display:block;color:var(--ink);font-weight:650}}
+  @media (max-width:680px){.nav .right .labbtn{display:none}.mobilemenu .mlab{display:block;color:var(--ink);font-weight:650}}
 
   /* 상단 로고 글자 높이를 BoanLab 로고와 맞춤 */
   .nav .brand{font-size:25px;gap:13px;white-space:nowrap}
@@ -550,7 +549,6 @@
 
   /* 하위 페이지의 첫 제목은 페이지 제목 크기 */
   .page:not(#page-home)>section:first-child .sec-head h2{font-size:var(--fs-h1)}
-  @media (min-width:921px) and (max-width:1060px){.nav .inner nav a,.nav .inner nav button.ddtrigger{font-size:var(--fs-xs)}}
   .fbrand .brand{display:flex;color:var(--ink);font-size:var(--fs-h3)}
   @media (max-width:560px){
     .ecosys,.tilerow{grid-template-columns:minmax(0,1fr)}.ecosys *{min-width:0}
@@ -558,3 +556,25 @@
     .tile{grid-template-columns:34px minmax(0,1fr)}.tile .chip{grid-column:2;justify-self:start}.tile .tt{white-space:normal}
   }
   @media (max-width:560px){.slayer.w{grid-template-columns:minmax(0,1fr)}}
+
+  /* ===== BoanLab, SOLID Cloud와 같은 상단, 버튼, 여백 ===== */
+  .wrap,.nav .inner{padding-inline:clamp(16px,3vw,28px)}
+  .nav{background:var(--paper);backdrop-filter:none}
+  .nav .inner{height:64px}
+  .nav .inner nav{gap:22px;margin-left:0;white-space:nowrap}
+  .nav .inner nav a.on{font-weight:650}.nav .inner nav a.on::after{bottom:-16px}
+  .nav .right{gap:8px}
+  .themebtn,.menubtn{align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:0 12px;font:400 var(--fs-sm)/1.2 var(--sans);white-space:nowrap}
+  .themebtn:not(.menubtn){display:inline-flex}
+  .themebtn .ic{width:1.5em;height:1.5em;stroke-width:1.5;vertical-align:0}
+  .themebtn.labbtn{padding:0 14px;font-weight:650}
+  .btn{min-height:46px;padding:8px 22px;font-weight:650}
+  .eyebrow{letter-spacing:.1em}
+  section{padding:clamp(28px,3.6vw,44px) 0}
+  .hero{padding:clamp(32px,4.6vw,56px) 0}
+  .hero h1{line-height:1.04;letter-spacing:-.04em;font-weight:820}
+  .sec-head h2,.statement .q,.final h2{line-height:1.15;letter-spacing:-.03em;font-weight:800}
+  .final{text-align:left;padding:clamp(32px,4vw,48px) 0}.final h2,.final p{margin-left:0;margin-right:0;max-width:none}.final .cta{justify-content:flex-start;margin-top:22px}
+  footer{padding:36px 0 20px}.fbot{margin-top:24px;padding-top:14px}.fgrid a{padding:3px 0}.fgrid h4{text-transform:none;letter-spacing:.06em}
+  @media (max-width:680px){.nav .right .labbtn{display:none}}
+  @media (max-width:400px){.nav .right{gap:6px}.themebtn,.menubtn{padding:0 9px}}
