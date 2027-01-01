@@ -21,7 +21,7 @@ description: International and domestic journal and conference publications of B
   <output id="count" for="q"></output>
 </form>
 <section class="set" id="international"><h2>{% include t.html ko="국제 논문지/학술대회" en="International journals and conferences" %}</h2>
-{% for y in site.data.publications_international %}<details class="year"{% if forloop.index <= 2 %} open{% endif %}><summary>{{ y.year }} <small>{{ y.items.size }}</small></summary><ul class="pubs">{% for p in y.items %}{% include pub.html p=p scope="intl" %}{% endfor %}</ul></details>{% endfor %}</section>
+{% for y in site.data.publications_international %}<details class="year" open><summary>{{ y.year }} <small>{{ y.items.size }}</small></summary><ul class="pubs">{% for p in y.items %}{% include pub.html p=p scope="intl" %}{% endfor %}</ul></details>{% endfor %}</section>
 <section class="set" id="domestic"><h2>{% include t.html ko="국내 논문지/학술대회" en="Domestic journals and conferences" %}</h2><p class="en note" lang="en">These papers were published in Korean, so titles and authors are shown as published.</p>
-{% for y in site.data.publications_domestic %}<details class="year"{% if forloop.index <= 1 %} open{% endif %}><summary>{{ y.year }} <small>{{ y.items.size }}</small></summary><ul class="pubs">{% for p in y.items %}{% include pub.html p=p scope="dom" %}{% endfor %}</ul></details>{% endfor %}</section>
+{% for y in site.data.publications_domestic %}<details class="year" open><summary>{{ y.year }} <small>{{ y.items.size }}</small></summary><ul class="pubs">{% for p in y.items %}{% include pub.html p=p scope="dom" %}{% endfor %}</ul></details>{% endfor %}</section>
 </div>
