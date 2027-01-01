@@ -53,7 +53,7 @@ BoanLab은 혁신적이고 실용적인 연구를 추구합니다. 이를 위해
 
 </details>
 
-<details class="fold" markdown="1">
+<details class="fold" markdown="1" open>
 <summary>학부연구생 모집 안내</summary>
 
 학생들의 원활한 학업 지원 위해 대학원 입학생에게 다양한 장학 제도를 운영하고 있으니 문의바랍니다.
@@ -103,7 +103,7 @@ Various scholarships are available to support incoming graduate students. Please
 
 </details>
 
-<details class="fold" markdown="1">
+<details class="fold" markdown="1" open>
 <summary>Undergraduate researchers</summary>
 
 Various scholarships are available to support incoming graduate students. Please contact us for details.
