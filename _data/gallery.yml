@@ -6,7 +6,7 @@
 - { image: ictc2025.webp, caption: "ICTC 2025 참가 (제주, 롯데호텔)", caption_en: "ICTC 2025 (Lotte Hotel, Jeju)" }
 - { image: ask2025-award.webp, caption: "ASK 2025 윤석민, 김채호, 남재현 한국전자통신연구원 원장상 수상 (대구, 경북대학교)", caption_en: "President Award of ETRI at ASK 2025 (Kyungpook National University, Daegu)" }
 - { image: ask2025.webp, caption: "ASK 2025 참가 (대구, 경북대학교)", caption_en: "ASK 2025 (Kyungpook National University, Daegu)" }
-- { image: k8s-openstack-2025.webp, caption: "2025 Kubernetes-Openstack 특강 (용인, 단국대학교)", caption_en: "Kubernetes and OpenStack lecture, 2025 (Dankook University, Yongin)" }
+- { image: k8s-openstack-2025.webp, caption: "2025 Kubernetes-Openstack 특강 (용인, 단국대학교)", caption_en: "Kubernetes and OpenStack Lecture, 2025 (Dankook University, Yongin)" }
 - { image: ack2024.webp, caption: "ACK 2024 참가 (광주, 전남대학교)", caption_en: "ACK 2024 (Chonnam National University, Gwangju)" }
 - { image: ack2024-award.webp, caption: "ACK 2024 차호현, 신주용, 남재현 한국인터넷진흥원 원장상 수상 (광주, 전남대학교)", caption_en: "President Award of KISA at ACK 2024 (Chonnam National University, Gwangju)" }
 - { image: ask2024.webp, caption: "ASK 2024 참가 (평창, 서울대학교)", caption_en: "ASK 2024 (Seoul National University, Pyeongchang)" }

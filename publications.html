@@ -2,7 +2,7 @@
 title: Publications
 eyebrow: Publications
 headline_ko: "보안은 믿어달라고 말하기 전에, 보여줄 수 있어야 합니다."
-headline: "Security should be shown, not just promised."
+headline: "Security Should Be Shown, Not Just Promised."
 lead_ko: "연구 결과를 논문으로 공개하고 검증받습니다."
 lead: "We publish our results so that others can verify them."
 title_ko: 논문
@@ -20,8 +20,8 @@ description: International and domestic journal and conference publications of B
   </fieldset>
   <output id="count" for="q"></output>
 </form>
-<section class="set" id="international"><h2>{% include t.html ko="국제 논문지/학술대회" en="International journals and conferences" %}</h2>
+<section class="set" id="international"><h2>{% include t.html ko="국제 논문지/학술대회" en="International Journals and Conferences" %}</h2>
 {% for y in site.data.publications_international %}<details class="year" open><summary>{{ y.year }} <small>{{ y.items.size }}</small></summary><ul class="pubs">{% for p in y.items %}{% include pub.html p=p scope="intl" %}{% endfor %}</ul></details>{% endfor %}</section>
-<section class="set" id="domestic"><h2>{% include t.html ko="국내 논문지/학술대회" en="Domestic journals and conferences" %}</h2><p class="en note" lang="en">These papers were published in Korean, so titles and authors are shown as published.</p>
+<section class="set" id="domestic"><h2>{% include t.html ko="국내 논문지/학술대회" en="Domestic Journals and Conferences" %}</h2><p class="en note" lang="en">These papers were published in Korean, so titles and authors are shown as published.</p>
 {% for y in site.data.publications_domestic %}<details class="year" open><summary>{{ y.year }} <small>{{ y.items.size }}</small></summary><ul class="pubs">{% for p in y.items %}{% include pub.html p=p scope="dom" %}{% endfor %}</ul></details>{% endfor %}</section>
 </div>

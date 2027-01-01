@@ -22,11 +22,11 @@ description: Jaehyun Nam, professor at Dankook University and supervisor of Boan
 </aside>
 <div class="en" lang="en" markdown="1">
 
-## Short biography
+## Short Biography
 
 Jaehyun Nam is a professor in the Department of Computer Engineering, College of AI Convergence, Dankook University. He is also maintaining a CNCF sandbox project, [KubeArmor](https://github.com/kubearmor/KubeArmor). He received his Ph.D. in School of Computing (advisor, Professor Seungwon Shin) from KAIST. He previously received his B.S. in Computer Science and Engineering from Sogang University and his M.S. in Graduate School of Information Security (advisor, Professor KyoungSoo Park) from KAIST. Before joining Dankook University, he was a principal scientist at AccuKnox and designed various security solutions for today’s cloud and edge computing systems.
 
-## Research interests
+## Research Interests
 
 His research interests focus on networked systems and security. He is especially interested in security issues in cloud and edge computing systems, including Software-defined Networking (SDN), Network Function Virtualization (NFV), Internet of Things (IoT), and containerization (Docker and Kubernetes).
 
@@ -70,7 +70,7 @@ See the [publication list](/publications/).
 </details>
 
 <details class="fold" markdown="1" open>
-<summary>Honors and awards</summary>
+<summary>Honors and Awards</summary>
 
 - **President Award of National Information Society Agency (NIA)** (Nov 2025)
   - Best paper at Annual Conference of Korea Information Processing Society (KIPS) 2025
