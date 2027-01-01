@@ -14,7 +14,7 @@ BoanLab (단국대학교 네트워크 시스템 및 보안 연구실) 홈페이�
 | 갤러리 | `_data/gallery.yml`, 사진은 `assets/img/gallery/` |
 | 연구 분야 | `_data/research.yml` |
 | 교수 소개 | `supervisor.md` |
-| KloudZone | `kloudzone/` (kloud.zone 사본) |
+| KloudZone | `kloudzone/` (kloud.zone 사본에 BoanLab 버튼 추가) |
 | SOLID Cloud | `solidcloud/`, 메뉴는 `_data/solid_nav.yml` |
 | 모집 안내 | `contact.md` |
 | 상단 메뉴 | `_data/nav.yml` |

@@ -534,3 +534,9 @@
   .tile.owner .olink .ic{font-size:12px}
   .tile.owner .oaff{font-size:.78rem;color:var(--muted);padding-left:9px;border-left:1px solid var(--line-2)}
   .tile.owner .chip{align-self:center}
+
+  /* BoanLab 홈페이지로 가는 버튼. 좁은 화면에서는 메뉴 안에 표시 */
+  .labbtn{font-family:var(--sans);font-weight:650;color:var(--ink);text-decoration:none;white-space:nowrap;line-height:15px}
+  @media (min-width:921px) and (max-width:1060px){.nav .inner nav{gap:15px;white-space:nowrap}}
+  .mobilemenu .mlab{display:none}
+  @media (max-width:520px){.nav .right .labbtn{display:none}.mobilemenu .mlab{display:block;color:var(--ink);font-weight:650}}
