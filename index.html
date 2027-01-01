@@ -40,11 +40,11 @@
 <section class="band"><div class="wrap duo">
   <div><div class="head"><h2>{% include t.html ko="최근 논문" en="Recent publications" %}</h2><a class="more" href="{{ '/publications/' | relative_url }}">{% include t.html ko="전체 논문 보기" en="All publications" %}</a></div>
   <ul class="pubs panel">
-  {% assign left = 4 %}{% for y in site.data.publications_international %}{% for p in y.items %}{% if left > 0 %}{% include pub.html p=p scope="intl" %}{% assign left = left | minus: 1 %}{% endif %}{% endfor %}{% endfor %}
+  {% assign left = 6 %}{% for y in site.data.publications_international %}{% for p in y.items %}{% if left > 0 %}{% include pub.html p=p scope="intl" %}{% assign left = left | minus: 1 %}{% endif %}{% endfor %}{% endfor %}
   </ul>
   </div>
   <div><div class="head"><h2>{% include t.html ko="소식" en="News" %}</h2><a class="more" href="{{ '/awards/' | relative_url }}">{% include t.html ko="전체 수상 보기" en="All awards" %}</a></div>
-  <ul class="news">{% for n in site.data.news limit:5 %}<li><time datetime="{{ n.date }}">{{ n.date }}</time><div>{% include t.html ko=n.text en=n.text_en %}</div></li>{% endfor %}</ul></div>
+  <ul class="news">{% for n in site.data.news limit:6 %}<li><time datetime="{{ n.date }}">{{ n.date }}</time><div>{% include t.html ko=n.text en=n.text_en %}</div></li>{% endfor %}</ul></div>
 </div></section>
 
 <section class="final"><div class="wrap">
