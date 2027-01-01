@@ -16,7 +16,6 @@ BoanLab (단국대학교 네트워크 시스템 및 보안 연구실) 홈페이�
 | 교수 소개 | `supervisor.md` |
 | SOLID Cloud | `solid-cloud.md` |
 | 모집 안내 | `contact.md` |
-| 홈 화면 연구 계층도 | `_data/stack.yml` |
 | 상단 메뉴 | `_data/nav.yml` |
 
 홈 화면의 Recent publications에는 국제 논문 목록의 최신 4편이 자동으로 표시됩니다.

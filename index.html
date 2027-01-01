@@ -45,32 +45,6 @@
   </ul>
 </div></section>
 
-<section class="band"><div class="wrap">
-  <p class="eyebrow">Research</p>
-  <div class="head"><h2>{% include t.html ko="클라우드와 AI, 두 영역을 하나의 기반으로." en="Cloud and AI, two domains on one foundation." %}</h2><a class="more" href="{{ '/research/' | relative_url }}">{% include t.html ko="연구 자세히 보기" en="Explore our research" %}</a></div>
-  <p class="sub">{% include t.html ko="두 영역을 각각의 전문성으로 다루면서도, 같은 기술 기반 위에서 연구합니다. 각 연구가 어느 계층에서 동작하는지 함께 보여 드립니다." en="We treat each with its own expertise, yet research both on the same technical foundation. Here is which layer each study works at." %}</p>
-  <div class="layers">
-  {% for l in site.data.stack %}<div class="layer {{ l.color }}">
-    <p class="side"><b>{{ l.layer }}</b>{% include t.html ko=l.name_ko en=l.name_en %}</p>
-    <div class="body"><h3>{% include t.html ko=l.area_ko en=l.area_en %}</h3><ul>
-    {% for i in l.items %}{% assign key = i.paper | append: ":" %}{% assign link = nil %}{% for y in site.data.publications_international %}{% for p in y.items %}{% assign head = p.title | split: ":" | first | append: ":" %}{% if head == key %}{% assign link = p.url %}{% endif %}{% endfor %}{% endfor %}<li>{% if link %}<a href="{{ link | escape }}">{% endif %}<b>{{ i.paper }}</b>{% include t.html ko=i.ko en=i.en %}{% if link %}</a>{% endif %}</li>{% endfor %}
-    </ul></div>
-  </div>{% endfor %}
-  <p class="core"><b>eBPF</b><span>{% include t.html ko="실시간 관측 · 선제 차단 · 정책 자동 생성" en="Real-time observation · Preemptive blocking · Policy synthesis" %}</span><small>{% include t.html ko="연구실의 핵심 기반 기술" en="Our core technology" %}</small></p>
-  </div>
-</div></section>
-
-<section class="band"><div class="wrap">
-  <p class="eyebrow">In production</p>
-  <div class="head"><h2>{% include t.html ko="이미 현장에서 돌아가고 있습니다." en="Already running in the field." %}</h2><a class="more" href="https://kloud.zone/">{% include t.html ko="KloudZone 제품 보기" en="See KloudZone products" %}</a></div>
-  <p class="sub">{% include t.html ko="단국대학교 구성원은 SOLID라는 이름의 세 가지 서비스를 쓰고 있습니다. 연구실의 기술을 제품으로 만든 KloudZone이 그 기반입니다." en="Members of Dankook University use three services under the SOLID name. They are built on KloudZone, the products that grew out of our research." %}</p>
-  <ul class="stack">
-    <li class="k"><a href="{{ '/solid-cloud/' | relative_url }}"><span>SOLID Cloud</span><div><b>{% include t.html ko="사설 클라우드 통합 관리" en="Private cloud management" %}</b><small>{% include t.html ko="KloudHub 기반" en="Built on KloudHub" %}</small></div></a></li>
-    <li class="a"><a href="https://boanlab.github.io/KloudChat/"><span>SOLID LLM</span><div><b>{% include t.html ko="자체 호스팅 생성형 AI" en="Self-hosted generative AI" %}</b><small>{% include t.html ko="KloudChat 기반" en="Built on KloudChat" %}</small></div></a></li>
-    <li class="o"><a href="https://boanlab.github.io/gShare/"><span>SOLID GPU</span><div><b>{% include t.html ko="GPU 자원 공유" en="GPU sharing" %}</b><small>{% include t.html ko="gShare 기반" en="Built on gShare" %}</small></div></a></li>
-  </ul>
-</div></section>
-
 <section class="band"><div class="wrap duo">
   <div><div class="head"><h2>{% include t.html ko="최근 논문" en="Recent publications" %}</h2><a class="more" href="{{ '/publications/' | relative_url }}">{% include t.html ko="전체 논문 보기" en="All publications" %}</a></div>
   <ul class="pubs panel">

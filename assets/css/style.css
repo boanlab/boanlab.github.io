@@ -77,7 +77,7 @@ h3{font-size:1.06rem;line-height:1.45;letter-spacing:-.01em;font-weight:700}
 .stack a>span{background:var(--c);color:var(--paper);padding:18px 20px;font-weight:700}
 .stack div{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:2px 20px;padding:16px 20px}.stack small{font:.8rem var(--mono);color:var(--faint)}.stack a:hover{border-color:var(--c)}
 .final .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 40px;padding-block:clamp(32px,4vw,48px)}.final{border-bottom:1px solid var(--line)}.final h2{font-size:clamp(1.35rem,2.4vw,1.75rem)}.final p{margin-top:8px;color:var(--soft)}
-.final h2{max-width:20ch;margin-inline:auto}.final p{margin-top:18px;color:var(--soft)}.final .go{margin-top:28px}.final p a:not(.btn){color:var(--accent-t)}
+.final h2{max-width:20ch}.final p{margin-top:18px;color:var(--soft)}.final .go{margin-top:28px}.final p a:not(.btn){color:var(--accent-t)}
 
 .title .wrap{padding-block:clamp(28px,3.6vw,44px)}
 .title h1{font-size:clamp(1.9rem,4.2vw,2.9rem);line-height:1.15;max-width:24ch}.title p:not(.eyebrow){max-width:68ch;margin-top:14px;color:var(--soft);font-size:1.08rem}
