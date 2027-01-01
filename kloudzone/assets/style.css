@@ -537,6 +537,11 @@
 
   /* BoanLab 홈페이지로 가는 버튼. 좁은 화면에서는 메뉴 안에 표시 */
   .labbtn{font-family:var(--sans);font-weight:650;color:var(--ink);text-decoration:none;white-space:nowrap;line-height:15px}
-  @media (min-width:921px) and (max-width:1060px){.nav .inner nav{gap:15px;white-space:nowrap}}
+  @media (min-width:921px) and (max-width:1060px){.nav .inner{gap:16px}.nav .inner nav{gap:15px;margin-left:0;white-space:nowrap}}
   .mobilemenu .mlab{display:none}
   @media (max-width:520px){.nav .right .labbtn{display:none}.mobilemenu .mlab{display:block;color:var(--ink);font-weight:650}}
+
+  /* 상단 로고 글자 높이를 BoanLab 로고와 맞춤 */
+  .nav .brand{font-size:25px;gap:13px;white-space:nowrap}
+  .nav .brand .mk{width:21px;height:21px;flex:none}.nav .brand .mk::after{right:-5px;bottom:-5px;width:11px;height:11px}
+  @media (max-width:400px){.nav .brand{font-size:21px;gap:11px}.nav .brand .mk{width:18px;height:18px}.nav .inner{gap:12px}}
