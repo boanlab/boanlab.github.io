@@ -1,6 +1,10 @@
 ---
 title: Contact
-eyebrow: Join us
+eyebrow: Contact
+headline_ko: "검증할 수 있는 보안을, 함께 만들 사람을 찾습니다."
+headline: "Build security that people can verify."
+lead_ko: "연구로 끝나지 않는 일을 합니다. 우리가 만든 것은 실제 환경에서 돌아가고, 누구나 열어 볼 수 있게 공개됩니다."
+lead: "Research that ships. What we build runs in production and is open for anyone to read."
 permalink: /contact/
 title_ko: 문의 및 모집
 description: BoanLab 대학원생 및 학부연구생 모집 안내
@@ -8,6 +12,12 @@ description: BoanLab 대학원생 및 학부연구생 모집 안내
 <div class="wrap sec prose" markdown="1">
 
 <p class="btns"><a class="btn" href="mailto:boan@boanlab.com">boan@boanlab.com</a> <a class="btn line" href="https://boan.link/join">{% include t.html ko="학부연구생 지원" en="Apply as an undergraduate researcher" %}</a></p>
+
+<h2>{% include t.html ko="우리가 보는 다섯 가지" en="Who we look for" %}</h2>
+<ul class="traits"><li><b>{% include t.html ko="스스로 시작하는 사람" en="Self starters" %}</b><span>{% include t.html ko="할 일을 정해 주기를 기다리지 않습니다." en="You don’t wait to be told what to do." %}</span></li><li><b>{% include t.html ko="스스로 배우는 사람" en="Self learners" %}</b><span>{% include t.html ko="물어보면 알려 주지만, 파고드는 건 본인 몫입니다." en="We’ll coach you, but the digging is yours." %}</span></li><li><b>{% include t.html ko="근본부터 따지는 사람" en="Clear thinkers" %}</b><span>{% include t.html ko="겉을 덮지 않고 바닥까지 내려가 풉니다." en="You go to the bottom of a problem, not around it." %}</span></li><li><b>{% include t.html ko="분명하게 말하는 사람" en="Clear communicators" %}</b><span>{% include t.html ko="떨어져 일할 때가 많아, 말과 글이 분명해야 합니다." en="We often work apart, so words have to be clear." %}</span></li><li><b>{% include t.html ko="함께 일하는 사람" en="Team players" %}</b><span>{% include t.html ko="생각이 다른 동료와도 끝까지 같이 갑니다." en="You keep going with people who think differently." %}</span></li></ul>
+
+<h2>{% include t.html ko="일하는 방식" en="How we work" %}</h2>
+<ul class="traits"><li><b>{% include t.html ko="다루는 것" en="What" %}</b><span>{% include t.html ko="클라우드·AI 보안, 런타임 시스템, GPU 인프라" en="Cloud and AI security, runtime systems, GPU infrastructure" %}</span></li><li><b>{% include t.html ko="기술" en="Stack" %}</b><span>{% include t.html ko="eBPF · Go · Kubernetes · React" en="eBPF · Go · Kubernetes · React" %}</span></li><li><b>{% include t.html ko="공개" en="Open" %}</b><span>{% include t.html ko="핵심 기술은 오픈소스로 공개" en="Core technology is open-sourced" %}</span></li></ul>
 
 <div class="ko" lang="ko" markdown="1">
 

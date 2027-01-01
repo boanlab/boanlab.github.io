@@ -2,20 +2,20 @@
 ---
 <section class="hero"><div class="wrap">
   <div>
-    <p class="eyebrow">Cloud · Network · AI security</p>
-    <h1><span class="ko" lang="ko">네트워크 시스템 및 <em>보안</em> 연구실</span><span class="en" lang="en">Networked Systems and <em>Security</em> Lab</span></h1>
-    <p class="sub">{% include t.html ko="클라우드 컴퓨팅 시스템을 위한 시스템, 네트워크, 데이터 보안을 연구합니다." en="Research on system, network, and data security for cloud computing systems" %}</p>
+    <p class="eyebrow">Cloud Security · AI Security · Infrastructure</p>
+    <h1><span class="ko" lang="ko">클라우드와 AI를,<br>중단 없이 <em>안전하게.</em></span><span class="en" lang="en"><em>Secure</em> cloud and AI,<br>with zero downtime.</span></h1>
+    <p class="sub">{% include t.html ko="단국대학교 네트워크 시스템 및 보안 연구실(BoanLab)은 클라우드와 AI 인프라를 지키는 기술을 연구합니다. 위협이 실제로 실행되기 전에 차단하고, 연구를 실제로 돌아가는 소프트웨어로 만듭니다." en="The Networked Systems and Security Lab (BoanLab) at Dankook University researches how to protect cloud and AI infrastructure. We stop threats before they run, and turn research into software that actually runs." %}</p>
     <p class="btns"><a class="btn" href="{{ '/research/' | relative_url }}">{% include t.html ko="연구 소개" en="Our research" %}</a> <a class="btn line" href="{{ '/contact/' | relative_url }}">{% include t.html ko="연구실 지원 안내" en="Join the lab" %}</a></p>
   </div>
-  <div class="map" role="img" aria-label="Research overview: containers, 5G cores, and AI services run in user space. In the kernel, eBPF lets us observe, protect, and automate.">
-    <p class="cap"><span>{% include t.html ko="연구 개요" en="Research overview" %}</span><span>{% include t.html ko="워크로드 → 대응" en="workload → response" %}</span></p>
+  <div class="map" role="img" aria-label="How it works: cloud workloads, AI workloads, and AI/cloud infrastructure are watched in real time through eBPF, which lets us observe, protect, and automate.">
+    <p class="cap"><span>{% include t.html ko="동작 원리" en="How it works" %}</span><span>{% include t.html ko="워크로드 → 대응" en="workload → response" %}</span></p>
     <div class="three">
-      <div class="unit"><svg class="ic" viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9zM4 7.5l8 4.5 8-4.5M12 12v9"/></svg>{% include t.html ko="컨테이너" en="Containers" %}</div>
-      <div class="unit"><svg class="ic" viewBox="0 0 24 24"><path d="M12 11v10M8.5 21h7M8 13a5 5 0 1 1 8 0M5.2 15.5a9 9 0 1 1 13.6 0"/></svg>{% include t.html ko="5G 코어" en="5G cores" %}</div>
-      <div class="unit"><svg class="ic" viewBox="0 0 24 24"><path d="M7 7h10v10H7zM10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></svg>{% include t.html ko="AI 서비스" en="AI services" %}</div>
+      <div class="unit"><svg class="ic" viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9zM4 7.5l8 4.5 8-4.5M12 12v9"/></svg>{% include t.html ko="클라우드 워크로드" en="Cloud workloads" %}</div>
+      <div class="unit"><svg class="ic" viewBox="0 0 24 24"><path d="M7 7h10v10H7zM10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></svg>{% include t.html ko="AI 워크로드" en="AI workloads" %}</div>
+      <div class="unit"><svg class="ic" viewBox="0 0 24 24"><path d="M4 4h16v6H4zM4 14h16v6H4zM7.5 7h.01M7.500 17h.01M11 7h6M11 17h6"/></svg>{% include t.html ko="AI/클라우드 인프라" en="AI/Cloud infra" %}</div>
     </div>
-    <p class="edge">{% include t.html ko="사용자 공간 / 커널 공간" en="user space / kernel space" %}</p>
-    <div class="engine">{% include t.html ko="리눅스 커널 속 eBPF" en="eBPF in the Linux kernel" %}</div>
+    <p class="edge">{% include t.html ko="실시간 관측 · 비침투" en="Real-time · non-intrusive" %}</p>
+    <div class="engine">BoanLab · eBPF</div>
     <div class="conn"><i></i><i></i><i></i></div>
     <div class="three">
       <div class="unit o"><svg class="ic" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></svg>{% include t.html ko="관측" en="Observe" %}</div>
@@ -35,15 +35,47 @@
 </ul></div></section>
 
 <section class="band"><div class="wrap">
-  <p class="eyebrow">What we study</p>
-  <h2>{% include t.html ko="연구 분야" en="Research areas" %}</h2>
-  <ul class="cards">
-    <li><svg class="ic" viewBox="0 0 24 24"><circle cx="10.500" cy="10.500" r="6.500"/><path d="M15.500 15.500L21 21M7.500 11.500l2-2.500 2 2.500 2-3"/></svg><h3>{% include t.html ko="클라우드 관측 및 보안" en="Cloud Observability and Security" %}</h3></li>
-    <li><svg class="ic" viewBox="0 0 24 24"><path d="M4 4h16v6H4zM4 14h9M4 14v6h8M7 7h.01M7 17h.01M15 16.500h6V21h-6zM16.500 16.500V15a1.500 1.500 0 0 1 3 0v1.500"/></svg><h3>{% include t.html ko="안전한 클라우드 인프라" en="Secure Cloud Infrastructure" %}</h3></li>
-    <li><svg class="ic" viewBox="0 0 24 24"><path d="M5 8h14v11H5zM12 8V4M9 12.500v1.500M15 12.500v1.500M2.500 12v4M21.500 12v4"/><circle cx="12" cy="3.500" r=".8"/></svg><h3>{% include t.html ko="AI 보안 자동화" en="AI Security Automation" %}</h3></li>
-    <li><svg class="ic" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6zM15 3v4h4M9 13l2.500 2.500L16 11"/></svg><h3>{% include t.html ko="적응형 정책 합성" en="Adaptive Policy Synthesis" %}</h3></li>
+  <p class="eyebrow">What we do</p>
+  <h2>{% include t.html ko="연구, 시스템, 사람이 함께 움직입니다." en="Research, systems, and people, working together." %}</h2>
+  <p class="sub">{% include t.html ko="독자적인 보안 기술을 연구하고, 실제로 돌아가는 시스템으로 만들어, 직접 운영합니다. 세 가지가 맞물릴 때 보안은 비로소 제 역할을 합니다." en="We research our own security technology, build it into systems that actually run, and operate them ourselves. Security works only when all three come together." %}</p>
+  <ul class="cards three-up">
+    <li><a href="{{ '/research/' | relative_url }}"><svg class="ic" viewBox="0 0 24 24"><path d="M10.500 4a6.500 6.500 0 1 0 0 13 6.500 6.500 0 0 0 0-13zM15.500 15.500L21 21"/></svg><h3>{% include t.html ko="연구" en="Research" %}</h3><p>{% include t.html ko="설정을 점검하는 데 그치지 않고, 무엇이 실제로 실행됐는지 봅니다. 위협은 완료되기 전에 차단합니다." en="We don’t stop at config checks. We see what actually ran, and block threats before they finish." %}</p><span class="more">{% include t.html ko="연구 살펴보기" en="Explore research" %}</span></a></li>
+    <li><a href="https://kloud.zone/"><svg class="ic" viewBox="0 0 24 24"><path d="M12 3l8 4.500v9L12 21l-8-4.500v-9zM4 7.500l8 4.500 8-4.500M12 12v9"/></svg><h3>{% include t.html ko="시스템" en="Systems" %}</h3><p>{% include t.html ko="연구를 논문과 데모에서 멈추지 않습니다. 실제로 돌아가는 소프트웨어로 만들어 KloudZone 제품으로 이어 갑니다." en="We don’t leave research in papers and demos. We build it into software that actually runs, and carry it on as KloudZone products." %}</p><span class="more">{% include t.html ko="KloudZone 살펴보기" en="Explore KloudZone" %}</span></a></li>
+    <li><a href="{{ '/members/' | relative_url }}"><svg class="ic" viewBox="0 0 24 24"><path d="M9 11a3.500 3.500 0 1 0 0-7 3.500 3.500 0 0 0 0 7zM2.500 20c0-3.600 2.900-6 6.500-6s6.500 2.400 6.500 6M16 4.500a3.500 3.500 0 0 1 0 6.500M18 14.500c2.100.800 3.500 2.700 3.500 5.500"/></svg><h3>{% include t.html ko="사람" en="People" %}</h3><p>{% include t.html ko="네트워크·시스템 보안을 오래 파고든 사람들입니다. 로그를 모아 사후에 분석하는 대신, 실제 동작을 그 자리에서 지키는 길을 택했습니다." en="We have spent years on networked-systems and security research, and chose to protect real behavior on the spot instead of analyzing logs after the fact." %}</p><span class="more">{% include t.html ko="구성원 보기" en="Meet the people" %}</span></a></li>
+  </ul>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <p class="eyebrow">Why BoanLab</p>
+  <h2 class="say"><span class="ko" lang="ko">탐지가 아니라 <em>예방</em>. 로그가 아니라 <em>실제 동작</em>.<br>그리고 검증할 수 있는 신뢰.</span><span class="en" lang="en"><em>Prevention</em>, not detection. <em>Reality</em>, not logs.<br>And trust you can verify.</span></h2>
+  <p class="sub">{% include t.html ko="위협을 사후에 분석하는 대신 실행 전에 막고, 핵심 기술을 논문과 오픈소스로 공개해 누구나 검증할 수 있게 합니다. 모든 결정에는 근거를 남깁니다." en="Instead of analyzing threats after the fact, we stop them before they run. We publish our core technology as papers and open source so anyone can verify it, and every decision leaves evidence." %}</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <p class="eyebrow">How it works</p>
+  <h2>{% include t.html ko="하나의 이벤트 흐름, 세 단계." en="One event stream, three steps." %}</h2>
+  <p class="sub">{% include t.html ko="실제로 관찰한 하나의 흐름을 차단과 정책 생성에 그대로 씁니다. 그래서 클라우드와 AI를 같은 기술로 지킵니다." en="One observed stream feeds both blocking and policy synthesis. That’s how we protect cloud and AI with the same technology." %}</p>
+  <ul class="cards three-up steps">
+    <li class="o"><p class="step"><i>1</i>Observe</p><h3>{% include t.html ko="실제 실행을 봅니다" en="See what actually runs" %}</h3><p>{% include t.html ko="잘게 흩어진 동작을 의미 있는 단위로 묶고, 프로세스의 부모–자식 관계로 사고의 앞뒤 맥락을 복원합니다." en="We fold scattered activity into meaningful units and rebuild the causal story from process lineage." %}</p><p class="who">Aquila · cnFlow · Calchas · gSonar</p></li>
+    <li class="p"><p class="step"><i>2</i>Protect</p><h3>{% include t.html ko="실행 전에 막습니다" en="Block before it runs" %}</h3><p>{% include t.html ko="위험한 동작을 끝나기 전에 차단합니다. 프록시도, 인증서 가로채기도 없습니다." en="We block risky actions before they finish. No proxy, no certificate interception." %}</p><p class="who">AgentKnox · CIRRUS · Optimus</p></li>
+    <li class="a"><p class="step"><i>3</i>Automate</p><h3>{% include t.html ko="정책을 대신 씁니다" en="Write policy for you" %}</h3><p>{% include t.html ko="관찰한 동작을 근거와 함께 여러 표준 정책 형식으로 자동 변환합니다." en="We turn observed behavior into standard policy formats automatically, with evidence attached." %}</p><p class="who">KubeScribe · Kunerva</p></li>
   </ul>
   <p class="after"><a class="more" href="{{ '/research/' | relative_url }}">{% include t.html ko="연구 자세히 보기" en="Explore our research" %}</a></p>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <p class="eyebrow">Research</p>
+  <h2>{% include t.html ko="클라우드와 AI, 두 영역을 하나의 기반으로." en="Cloud and AI, two domains on one foundation." %}</h2>
+  <p class="sub">{% include t.html ko="두 영역을 각각의 전문성으로 다루면서도, 같은 기술 기반 위에서 연구합니다. 각 연구가 어느 계층에서 동작하는지 함께 보여 드립니다." en="We treat each with its own expertise, yet research both on the same technical foundation. Here is which layer each study works at." %}</p>
+  <div class="layers">
+  {% for l in site.data.stack %}<div class="layer {{ l.color }}">
+    <p class="side"><b>{{ l.layer }}</b>{% include t.html ko=l.name_ko en=l.name_en %}</p>
+    <div class="body"><h3>{% include t.html ko=l.area_ko en=l.area_en %}</h3><ul>
+    {% for i in l.items %}{% assign key = i.paper | append: ":" %}{% assign link = nil %}{% for y in site.data.publications_international %}{% for p in y.items %}{% assign head = p.title | split: ":" | first | append: ":" %}{% if head == key %}{% assign link = p.url %}{% endif %}{% endfor %}{% endfor %}<li>{% if link %}<a href="{{ link | escape }}">{% endif %}<b>{{ i.paper }}</b>{% include t.html ko=i.ko en=i.en %}{% if link %}</a>{% endif %}</li>{% endfor %}
+    </ul></div>
+  </div>{% endfor %}
+  <p class="core"><b>eBPF</b><span>{% include t.html ko="실시간 관측 · 선제 차단 · 정책 자동 생성" en="Real-time observation · Preemptive blocking · Policy synthesis" %}</span><small>{% include t.html ko="연구실의 핵심 기반 기술" en="Our core technology" %}</small></p>
+  </div>
 </div></section>
 
 <section class="band"><div class="wrap">
@@ -61,14 +93,15 @@
 </div></section>
 
 <section class="band"><div class="wrap">
-  <p class="eyebrow">Platform</p>
-  <h2>SOLID Cloud Platform @ DKU</h2>
-  <p class="sub">{% include t.html ko="학생들이 가상머신, 쿠버네티스 클러스터 등을 자유롭게 활용할 수 있는 사설 클라우드 플랫폼" en="A private cloud platform where students can freely use virtual machines, Kubernetes clusters, and more" %}</p>
+  <p class="eyebrow">In production</p>
+  <h2>{% include t.html ko="이미 현장에서 돌아가고 있습니다." en="Already running in the field." %}</h2>
+  <p class="sub">{% include t.html ko="단국대학교 구성원은 SOLID라는 이름의 세 가지 서비스를 쓰고 있습니다. 연구실의 기술을 제품으로 만든 KloudZone이 그 기반입니다." en="Members of Dankook University use three services under the SOLID name. They are built on KloudZone, the products that grew out of our research." %}</p>
   <ul class="stack">
-    <li class="a"><a href="https://boanlab.github.io/KloudChat/"><span>LLM</span><b>KloudChat</b></a></li>
-    <li class="o"><a href="https://boanlab.github.io/gShare/"><span>GPU</span><b>gShare</b></a></li>
-    <li class="k"><a href="{{ '/solid-cloud/' | relative_url }}"><span>Cloud</span><b>SOLID Cloud</b></a></li>
+    <li class="k"><a href="{{ '/solid-cloud/' | relative_url }}"><span>SOLID Cloud</span><div><b>{% include t.html ko="사설 클라우드 통합 관리" en="Private cloud management" %}</b><small>{% include t.html ko="KloudHub 기반" en="Built on KloudHub" %}</small></div></a></li>
+    <li class="a"><a href="https://boanlab.github.io/KloudChat/"><span>SOLID LLM</span><div><b>{% include t.html ko="자체 호스팅 생성형 AI" en="Self-hosted generative AI" %}</b><small>{% include t.html ko="KloudChat 기반" en="Built on KloudChat" %}</small></div></a></li>
+    <li class="o"><a href="https://boanlab.github.io/gShare/"><span>SOLID GPU</span><div><b>{% include t.html ko="GPU 자원 공유" en="GPU sharing" %}</b><small>{% include t.html ko="gShare 기반" en="Built on gShare" %}</small></div></a></li>
   </ul>
+  <p class="after"><a class="more" href="https://kloud.zone/">{% include t.html ko="KloudZone 제품 보기" en="See KloudZone products" %}</a></p>
 </div></section>
 
 <section class="band"><div class="wrap">
@@ -78,7 +111,7 @@
 </div></section>
 
 <section class="final"><div class="wrap">
-  <h2>{% include t.html ko="함께 연구할 대학원생과 학부연구생을 모집합니다" en="We are recruiting graduate students and undergraduate researchers" %}</h2>
-  <p class="ko" lang="ko">궁금한 점은 <a href="mailto:{{ site.email }}">{{ site.email }}</a>으로 문의해 주세요.</p><p class="en" lang="en">Questions? Write to <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+  <h2>{% include t.html ko="보안이 걸림돌이 아니라, 자신감의 근거가 되도록." en="So security becomes confidence, not a bottleneck." %}</h2>
+  <p class="ko" lang="ko">함께 연구할 대학원생과 학부연구생을 찾습니다. 궁금한 점은 <a href="mailto:{{ site.email }}">{{ site.email }}</a>으로 문의해 주세요.</p><p class="en" lang="en">We are looking for graduate students and undergraduate researchers. Questions? Write to <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
   <p class="go"><a class="btn" href="{{ '/contact/' | relative_url }}">{% include t.html ko="모집 안내 보기" en="How to apply" %}</a></p>
 </div></section>

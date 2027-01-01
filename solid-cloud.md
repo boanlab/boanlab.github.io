@@ -1,6 +1,10 @@
 ---
 title: SOLID Cloud Platform @ DKU
-eyebrow: Private cloud for students
+eyebrow: SOLID Cloud
+headline_ko: "이미 현장에서 돌아가고 있습니다."
+headline: "Already running in the field."
+lead_ko: "SOLID Cloud Platform @ DKU. 단국대학교 학생들을 위한 사설 클라우드입니다."
+lead: "SOLID Cloud Platform @ DKU, a private cloud for Dankook University students."
 permalink: /solid-cloud/
 description: 단국대학교 학생들이 가상머신과 쿠버네티스 클러스터를 자유롭게 활용할 수 있는 사설 클라우드 플랫폼
 ---
