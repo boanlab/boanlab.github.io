@@ -1,0 +1,9 @@
+---
+title: Projects
+eyebrow: Funded research
+permalink: /projects/
+description: Ongoing and past research projects at BoanLab.
+---
+<div class="wrap sec">
+{% for g in site.data.projects %}<section class="group"><h2>{{ g.group }}</h2><ul class="rows" lang="ko">{% for p in g.items %}<li><div><h3>{{ p.title }}</h3><p>{{ p.sponsor }}</p></div><p>{{ p.period }}<br>{{ p.role }}</p></li>{% endfor %}</ul></section>{% endfor %}
+</div>

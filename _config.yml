@@ -1,0 +1,12 @@
+title: BoanLab
+tagline: Networked Systems and Security Lab
+description: Research on system, network, and data security for cloud computing systems
+url: https://boanlab.github.io
+baseurl: ""
+email: boan@boanlab.com
+timezone: Asia/Seoul
+markdown: kramdown
+defaults:
+  - scope: { path: "" }
+    values: { layout: default }
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]

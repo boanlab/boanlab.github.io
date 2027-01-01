@@ -1,0 +1,9 @@
+---
+title: Gallery
+eyebrow: Lab life
+permalink: /gallery/
+description: Photos from BoanLab conferences, awards, and lectures.
+---
+<ul class="wrap sec photos" lang="ko">
+{% for g in site.data.gallery %}<li><a href="{{ '/assets/img/gallery/' | append: g.image | relative_url }}"><img loading="lazy" src="{{ '/assets/img/gallery/' | append: g.image | relative_url }}" alt="{{ g.caption | escape }}"></a><p>{{ g.caption }}</p></li>{% endfor %}
+</ul>

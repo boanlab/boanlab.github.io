@@ -1,0 +1,14 @@
+---
+title: Research
+eyebrow: What we study
+permalink: /research/
+description: Container runtime security, attack surface reduction, secure cloud infrastructure, cryptographic agility, and AI security research at BoanLab.
+---
+<nav class="jump wrap" aria-label="Research topics">{% for r in site.data.research %}<a href="#{{ r.id }}">{{ r.title }}</a>{% endfor %}</nav>
+<div class="wrap sec">
+{% for r in site.data.research %}<section class="topic" id="{{ r.id }}">
+  <h2>{{ r.title }}</h2>
+  <div><p>{{ r.text }}</p><ul>{% for p in r.points %}<li>{{ p }}</li>{% endfor %}</ul></div>
+  <a class="fig" href="{{ '/assets/img/research/' | append: r.image | relative_url }}"><img loading="lazy" src="{{ '/assets/img/research/' | append: r.image | relative_url }}" alt="Diagram: {{ r.title }}"></a>
+</section>{% endfor %}
+</div>

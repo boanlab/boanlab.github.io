@@ -1,0 +1,19 @@
+# 사진은 assets/img/members/ 에 넣고 파일 이름을 photo에 적으세요. 인원이 없는 그룹은 표시되지 않습니다.
+- group: Doctoral Students
+  people:
+    - { name: Chaeho Kim, note: DevOps Security, photo: chaeho-kim.webp }
+- group: Master's Students
+  people:
+    - { name: Hyunjong Moon, note: Crypto Agility, photo: hyunjong-moon.webp }
+    - { name: Jaeyoung Lee, note: MLOps, photo: jaeyoung-lee.webp }
+    - { name: Chanuk Park, note: 5G Security, photo: chanuk-park.webp }
+    - { name: Kyeonghyeon Gwon, note: AI Security, photo: kyeonghyeon-gwon.webp }
+    - { name: Hohyeon Cha, note: Cloud Infra & Security, photo: hohyeon-cha.webp }
+    - { name: Minsung Lee, note: Cloud Security, photo: minsung-lee.webp }
+    - { name: Junghyuk Park, note: Cloud Solutions, photo: junghyuk-park.webp }
+- group: Undergraduate Students
+  people: []
+- group: Alumni
+  people:
+    - { name: Jisu Kim, note: MegazoneCloud, photo: jisu-kim.webp }
+    - { name: Juyong Shin, note: KT Sports, photo: juyong-shin.webp }

@@ -1,0 +1,9 @@
+---
+title: Awards
+eyebrow: Recognition
+permalink: /awards/
+description: Awards received by BoanLab members.
+---
+<div class="wrap sec">
+{% for y in site.data.awards %}<section class="group"><h2>{{ y.year }}</h2><ul class="rows" lang="ko">{% for a in y.items %}<li><div><h3>{{ a.award }}</h3><p>{{ a.people }}</p></div><p>{{ a.event }}</p></li>{% endfor %}</ul></section>{% endfor %}
+</div>

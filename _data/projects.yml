@@ -1,0 +1,13 @@
+- group: Ongoing Projects
+  items:
+    - { title: "클라우드 환경을 위한 워크로드 관측 및 실시간 보안 기술 연구", sponsor: "한국연구재단", period: "Mar. 2023 – Feb. 2027", role: "연구책임자" }
+    - { title: "가상머신과 컨테이너가 혼재하는 단일 노드 환경에서 GPU 자원의 분할, 재구성 및 간섭을 최소화하는 공유 기술 개발", sponsor: "과학기술정보통신부 (IITP)", period: "Apr. 2026 – Dec. 2028", role: "연구책임자" }
+    - { title: "텔코용 고성능/고가용성 6G 크로스-클라우드 인프라 기술 개발", sponsor: "과학기술정보통신부 (IITP)", period: "Jan. 2025 – Dec. 2028", role: "참여연구" }
+    - { title: "거대 AI 서비스 지원 클라우드 컨티뉴엄 핵심 기술개발", sponsor: "과학기술정보통신부 (IITP)", period: "July 2023 – Dec. 2030", role: "참여연구" }
+    - { title: "빅데이터 기반 분산-딥러닝 플랫폼 연구교육과정 개발 및 운영", sponsor: "과학기술정보통신부 (IITP)", period: "July 2023 – Dec. 2027", role: "참여연구" }
+- group: Past Projects
+  items:
+    - { title: "Cloud-Native Crypto Agility 기술 연구", sponsor: "삼성SDS", period: "Jan. 2024 – Dec. 2024", role: "연구책임자" }
+    - { title: "클라우드 취약 암호 탐지기술 개발 및 암호 전환 기술 연구", sponsor: "국가보안기술연구소", period: "Apr. 2024 – Sept. 2024", role: "연구책임자" }
+    - { title: "기업의 다양한 환경을 지원하는 AI 기반 올인원 IT 인프라 관리 솔루션 개발", sponsor: "서울특별시 (서울경제진흥원)", period: "Sept. 2023 – Aug. 2024", role: "연구책임자" }
+    - { title: "컴퓨터 비전 기반 AI 헬스케어 연구교육과정 개발 및 운영", sponsor: "과학기술정보통신부 (IITP)", period: "Sept. 2022 – Dec. 2024", role: "참여연구" }

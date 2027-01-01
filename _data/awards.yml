@@ -1,0 +1,39 @@
+- year: 2026
+  items:
+    - { event: "한국정보처리학회 (ACK 2026)", award: "우수논문상", people: "김채호, 문현종, 남재현" }
+    - { event: "한국정보처리학회 (ACK 2026)", award: "우수논문상", people: "이재영, 남재현" }
+    - { event: "한국정보처리학회 (ACK 2026)", award: "은상", people: "김명두, 김채호, 남재현" }
+    - { event: "한국정보처리학회 (ACK 2026)", award: "동상", people: "김성민, 이서영, 남재현" }
+    - { event: "한국정보과학회 (KCC 2026)", award: "우수발표논문상", people: "이재영, 김명두, 남재현" }
+- year: 2025
+  items:
+    - { event: "한국정보보호학회 (MobiSec 2025)", award: "KIISC Best Poster Award", people: "이재영, 박찬욱, 남재현" }
+    - { event: "한국정보처리학회 (ACK 2025)", award: "한국지능정보사회진흥원 원장상", people: "서강, 남재현" }
+    - { event: "한국통신학회 (ICTC 2025)", award: "Best Paper Award", people: "김지수, 남재현" }
+    - { event: "한국정보처리학회 (ASK 2025)", award: "한국전자통신연구원 원장상", people: "윤석민, 김채호, 남재현" }
+- year: 2024
+  items:
+    - { event: "한국정보보호학회 (MobiSec 2024)", award: "Best Student Poster Award", people: "문현종, 신주용, 남재현" }
+    - { event: "한국정보처리학회 (ACK 2024)", award: "한국인터넷진흥원 원장상", people: "차호현, 신주용, 남재현" }
+    - { event: "한국정보처리학회 (ACK 2024)", award: "학부생논문경진대회 동상", people: "권경현, 남재현" }
+    - { event: "한국정보처리학회 (ASK 2024)", award: "정보통신산업진흥원 원장상", people: "김이수, 최승연, 남재현" }
+    - { event: "한국정보처리학회 (ASK 2024)", award: "우수논문상", people: "김채호, 남재현" }
+    - { event: "한국정보처리학회 (ASK 2024)", award: "학부생논문경진대회 장려상", people: "김지수, 남재현" }
+    - { event: "한국정보처리학회 (ASK 2024)", award: "학부생논문경진대회 장려상", people: "차승빈, 남재현" }
+- year: 2023
+  items:
+    - { event: "2023 사이버안보논문공모전", award: "대상", people: "유명성 (KAIST), 남재현 (단국대), 신승원 (KAIST)" }
+    - { event: "한국정보과학회 (KCC 2023)", award: "학부생 부문 우수상", people: "김이수, 유시환, 남재현" }
+    - { event: "2023 한국정보통신학회 춘계학술대회", award: "우수논문상", people: "류정화 (성신여대), 남재현 (단국대), 이일구 (성신여대)" }
+- year: 2022
+  items:
+    - { event: "2022 사이버안보논문공모전", award: "우수상", people: "유명성 (KAIST), 서현민 (KAIST), 최동민 (KAIST), 남재현 (단국대), 신승원 (KAIST)" }
+- year: 2020
+  items:
+    - { event: "2020 삼성휴먼테크논문상", award: "은상", people: "김진우, 남재현, 이수열, 신승원" }
+- year: 2016
+  items:
+    - { event: "2016 SDN World Congress", award: "Best SDN Solution Showcase Award", people: "이승수, 남재현" }
+- year: 2015
+  items:
+    - { event: "2015 한국정보보호학회 동계학술대회", award: "최우수논문상 (행정자치부 장관상)", people: "남재현" }

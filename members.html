@@ -1,0 +1,21 @@
+---
+title: Members
+eyebrow: People
+permalink: /members/
+description: Members of the Networked Systems and Security Lab at Dankook University.
+---
+<div class="wrap sec">
+<section class="group"><h2>Supervisor</h2>
+  <div class="boss">
+    <img src="{{ '/assets/img/members/jaehyun-nam.webp' | relative_url }}" alt="Jaehyun Nam" width="354" height="404">
+    <div><h3>Jaehyun Nam, Ph.D.</h3>
+      <p>Assistant Professor<br>Dept. of Computer Engineering, Dankook University</p>
+      <p>Cloud computing, 5G networking, Docker/Kubernetes, networked systems security</p>
+      <p><a href="mailto:namjh@dankook.ac.kr">namjh@dankook.ac.kr</a></p>
+      <p><a class="btn" href="{{ '/members/supervisor/' | relative_url }}">Full profile</a></p></div>
+  </div>
+</section>
+{% for g in site.data.members %}{% if g.people.size > 0 %}<section class="group"><h2>{{ g.group }}</h2>
+  <ul class="people">{% for m in g.people %}<li><img loading="lazy" src="{{ '/assets/img/members/' | append: m.photo | relative_url }}" alt="{{ m.name }}"><h3>{{ m.name }}</h3><p>{{ m.note }}</p></li>{% endfor %}</ul>
+</section>{% endif %}{% endfor %}
+</div>
