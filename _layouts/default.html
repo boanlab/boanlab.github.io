@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ page.lang | default: 'en' }}">
+<html lang="ko">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -13,7 +13,7 @@
 <meta property="og:url" content="{{ page.url | absolute_url }}">
 <meta property="og:image" content="{{ '/assets/img/og.jpg' | absolute_url }}">
 <meta name="twitter:card" content="summary_large_image">
-<script>try{const t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>{const r=document.documentElement;let t,l;try{t=localStorage.getItem('theme');l=localStorage.getItem('lang')}catch(e){}if(t)r.dataset.theme=t;r.lang=r.dataset.lang=l||(navigator.language.startsWith('ko')?'ko':'en')}</script>
 <link rel="icon" type="image/png" href="{{ '/assets/img/favicon.png' | relative_url }}">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
@@ -28,22 +28,23 @@
       {% endfor %}
     </nav>
     <div class="tools">
+      <button id="lang" type="button"><span class="ko" lang="en">EN</span><span class="en" lang="ko">한국어</span></button>
       <button id="theme" type="button" aria-label="Switch between light and dark theme"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
       <button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     </div>
   </div>
 </header>
 <main id="main">
-{% if page.title %}<div class="title"><div class="wrap">{% if page.eyebrow %}<p class="eyebrow">{{ page.eyebrow }}</p>{% endif %}<h1>{{ page.title }}</h1>{% if page.lead %}<p>{{ page.lead }}</p>{% endif %}</div></div>{% endif %}
+{% if page.title %}<div class="title"><div class="wrap">{% if page.eyebrow %}<p class="eyebrow">{{ page.eyebrow }}</p>{% endif %}<h1>{% include t.html ko=page.title_ko en=page.title %}</h1>{% if page.lead %}<p>{% include t.html ko=page.lead_ko en=page.lead %}</p>{% endif %}</div></div>{% endif %}
 {{ content }}
 </main>
 <footer>
   <div class="wrap">
     <div class="cols">
-      <div><strong>Networked Systems and Security Lab</strong><p>Dept. of Computer Engineering, Dankook University<br>152 Jukjeon-ro, Suji-gu, Yongin-si, Gyeonggi-do, 16890, Republic of Korea</p></div>
+      <div><strong>{% include t.html ko="네트워크 시스템 및 보안 연구실" en="Networked Systems and Security Lab" %}</strong><p>{% include t.html ko="단국대학교 컴퓨터공학과" en="Dept. of Computer Engineering, Dankook University" %}<br>{% include t.html ko="(16890) 경기도 용인시 수지구 죽전로 152" en="152 Jukjeon-ro, Suji-gu, Yongin-si, Gyeonggi-do, 16890, Republic of Korea" %}</p></div>
       <div><h2>Lab</h2>{% for n in site.data.nav %}{% if n.url != "/solid-cloud/" and n.url != "/contact/" %}<a href="{{ n.url | relative_url }}">{{ n.title }}</a>{% endif %}{% endfor %}</div>
       <div><h2>Platform</h2><a href="{{ '/solid-cloud/' | relative_url }}">SOLID Cloud</a><a href="https://boanlab.github.io/gShare/">SOLID GPU (gShare)</a><a href="https://boanlab.github.io/KloudChat/">SOLID LLM (KloudChat)</a></div>
-      <div><h2>Contact</h2><a href="{{ '/contact/' | relative_url }}" lang="ko">모집 안내</a><a href="mailto:{{ site.email }}">{{ site.email }}</a><a href="https://github.com/boanlab">github.com/boanlab</a></div>
+      <div><h2>Contact</h2><a href="{{ '/contact/' | relative_url }}">{% include t.html ko="모집 안내" en="Join us" %}</a><a href="mailto:{{ site.email }}">{{ site.email }}</a><a href="https://github.com/boanlab">github.com/boanlab</a></div>
     </div>
     <p class="copy">BoanLab @ Dankook University</p>
   </div>

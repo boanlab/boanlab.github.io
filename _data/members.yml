@@ -1,19 +1,23 @@
 # 사진은 assets/img/members/ 에 넣고 파일 이름을 photo에 적으세요. 인원이 없는 그룹은 표시되지 않습니다.
 - group: Doctoral Students
+  group_ko: 박사과정
   people:
-    - { name: Chaeho Kim, note: DevOps Security, photo: chaeho-kim.webp }
+    - { name: Chaeho Kim, name_ko: 김채호, note: DevOps Security, photo: chaeho-kim.webp }
 - group: Master's Students
+  group_ko: 석사과정
   people:
-    - { name: Hyunjong Moon, note: Crypto Agility, photo: hyunjong-moon.webp }
-    - { name: Jaeyoung Lee, note: MLOps, photo: jaeyoung-lee.webp }
-    - { name: Chanuk Park, note: 5G Security, photo: chanuk-park.webp }
-    - { name: Kyeonghyeon Gwon, note: AI Security, photo: kyeonghyeon-gwon.webp }
-    - { name: Hohyeon Cha, note: Cloud Infra & Security, photo: hohyeon-cha.webp }
+    - { name: Hyunjong Moon, name_ko: 문현종, note: Crypto Agility, photo: hyunjong-moon.webp }
+    - { name: Jaeyoung Lee, name_ko: 이재영, note: MLOps, photo: jaeyoung-lee.webp }
+    - { name: Chanuk Park, name_ko: 박찬욱, note: 5G Security, photo: chanuk-park.webp }
+    - { name: Kyeonghyeon Gwon, name_ko: 권경현, note: AI Security, photo: kyeonghyeon-gwon.webp }
+    - { name: Hohyeon Cha, name_ko: 차호현, note: Cloud Infra & Security, photo: hohyeon-cha.webp }
     - { name: Minsung Lee, note: Cloud Security, photo: minsung-lee.webp }
-    - { name: Junghyuk Park, note: Cloud Solutions, photo: junghyuk-park.webp }
+    - { name: Junghyuk Park, name_ko: 박정혁, note: Cloud Solutions, photo: junghyuk-park.webp }
 - group: Undergraduate Students
+  group_ko: 학부연구생
   people: []
 - group: Alumni
+  group_ko: 졸업생
   people:
-    - { name: Jisu Kim, note: MegazoneCloud, photo: jisu-kim.webp }
-    - { name: Juyong Shin, note: KT Sports, photo: juyong-shin.webp }
+    - { name: Jisu Kim, name_ko: 김지수, note: MegazoneCloud, photo: jisu-kim.webp }
+    - { name: Juyong Shin, name_ko: 신주용, note: KT Sports, photo: juyong-shin.webp }

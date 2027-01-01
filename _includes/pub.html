@@ -1,8 +1,8 @@
 <li class="pub" data-scope="{{ include.scope }}">
-  <span class="kind">{{ include.p.type }}</span>
+  <span class="kind">{% assign l = site.data.labels[include.p.type] %}{% include t.html ko=l.ko en=l.en %}</span>
   <div>
     <h3>{% if include.p.url %}<a href="{{ include.p.url | escape }}">{{ include.p.title | escape }}</a>{% else %}{{ include.p.title | escape }}{% endif %}</h3>
     <p>{{ include.p.authors | escape }}</p>
-    <p class="venue">{{ include.p.venue | escape }}{% if include.p.award %} <b>{{ include.p.award }}</b>{% endif %}</p>
+    <p class="venue">{{ include.p.venue | escape }}{% if include.p.award %} <b>{% assign l = site.data.labels[include.p.award] %}{% if l %}{% include t.html ko=l.ko en=l.en %}{% else %}{{ include.p.award }}{% endif %}</b>{% endif %}</p>
   </div>
 </li>

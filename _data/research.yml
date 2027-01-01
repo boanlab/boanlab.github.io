@@ -1,5 +1,11 @@
 - id: container-runtime-security
   title: Container Runtime Security
+  title_ko: "컨테이너 런타임 보안"
+  text_ko: "컨테이너는 호스트 운영체제의 커널을 공유하므로 런타임 보안이 매우 중요합니다. 한 컨테이너의 취약점 하나가 호스트 전체나 인접 컨테이너의 침해로 이어질 수 있습니다. 빌드 시점의 정적 분석은 유용하지만 제로데이 공격이나 런타임 공격을 막기에는 부족하며, 효과적인 보호를 위해서는 컨테이너의 동작을 실시간으로 관측하고 감시해야 합니다. SELinux, AppArmor 같은 기존 보안 프레임워크는 미리 정의된 정적 정책에 의존해 새로운 런타임 위협에 동적으로 대응하기 어렵습니다. 본 연구실은 eBPF를 활용해 이 간극을 메우고 커널 안에서 동적인 런타임 보안을 구현합니다."
+  points_ko:
+    - "실행 중인 컨테이너의 실시간 관측 및 위협 탐지"
+    - "파일, 프로세스, 네트워크 활동을 아우르는 교차 영역 행위 분석"
+    - "eBPF 기반의 동적 런타임 정책 집행 및 커널 수준 관측"
   image: runtime-security.webp
   text: "Container runtime security is crucial because containers share the host operating system kernel. A single vulnerability in one container can escalate and compromise the entire host or adjacent containers. Static analysis at build time is valuable but insufficient to defend against zero-day exploits or runtime attacks. Effective protection requires real-time observability and monitoring of container behavior. Traditional security frameworks such as SELinux and AppArmor rely on predefined static policies, which are difficult to adapt dynamically to novel runtime threats. We leverage eBPF to bridge this gap and achieve dynamic runtime enforcement within the kernel."
   points:
@@ -8,6 +14,13 @@
     - Dynamic runtime enforcement and kernel-level observability using eBPF
 - id: attack-surface-reduction
   title: Attack Surface Reduction in DevSecOps
+  title_ko: "DevSecOps 공격 표면 축소"
+  text_ko: "빠르게 변화하는 마이크로서비스를 보호하려면 공격 표면을 줄여야 합니다. 실제 운영 환경의 보안 정책은 시스템 콜 권한을 지나치게 넓게 허용하는 경우가 많아 권한 상승, 컨테이너 탈출, 내부 확산의 빌미가 됩니다. 이러한 과도한 권한은 배포 후에도 제거할 방법 없이 남아 커널을 노출시킵니다. 본 연구실은 개발자가 보안 규칙을 직접 작성하지 않아도 각 워크로드의 정상 동작을 자동으로 학습하고, 최소 권한 정책을 운영 환경에 지속적으로 적용하는 것을 목표로 합니다."
+  points_ko:
+    - "컨테이너별 커널 공간 시스템 콜 모니터링"
+    - "그래프 기반 머신러닝을 활용한 행위 그래프 구성 및 모델링"
+    - "컨테이너 역할별 화이트리스트 정책 자동 생성"
+    - "BPF-LSM과 seccomp를 통한 커널 경계에서의 정책 집행"
   image: attack-surface.webp
   text: "Attack surface reduction is vital for securing rapidly evolving microservices. In production environments, traditional security policies often retain overly broad system call permissions, enabling privilege escalation, breakout, and lateral movement. Once deployed, these excessive privileges remain active, exposing the kernel without an effective mechanism for removal. Our goal is to automatically learn each workload’s legitimate behavior and enforce least-privilege policies back into production environments continuously, without requiring developers to manually craft security rules."
   points:
@@ -17,6 +30,12 @@
     - Policy enforcement at the kernel boundary via BPF-LSM and seccomp
 - id: cloud-infrastructure
   title: Secure and Performant Cloud Infrastructure
+  title_ko: "안전한 고성능 클라우드 인프라"
+  text_ko: "현대 클라우드 인프라는 갈수록 동적으로 변하는 환경에서 높은 성능과 강력한 보안을 함께 달성해야 합니다. 기존 시스템은 처리량, 지연 시간, 보안 사이의 균형을 맞추기 어려워 배포와 운영 과정에서 비효율이나 취약점이 생기곤 합니다. 본 연구실은 성능 최적화, 런타임 보안 집행, 배포 자동화를 하나의 프레임워크로 통합하는 연구를 수행합니다. 네트워크 집약적 워크로드를 가속하고, 런타임에 적응형 보안 제어를 적용하며, 최적화되고 보호된 환경의 구축을 자동화하는 시스템을 탐구합니다. 코드형 인프라(IaC) 방법론을 커널 내 성능 및 보안 기법과 연결하여 확장 가능하고 견고하며 안전한 인프라 운영을 실현합니다."
+  points_ko:
+    - "클라우드 인프라를 위한 고성능 네트워킹"
+    - "런타임 행위 기반 보안 제어"
+    - "IaC를 통한 인프라 최적화 자동화"
   image: infrastructure.webp
   text: "Modern cloud infrastructure must achieve both high performance and strong security in increasingly dynamic environments. Traditional systems often struggle to balance throughput, latency, and security, resulting in inefficiencies or vulnerabilities during deployment and operation. To address this, our research focuses on integrating performance optimization, runtime security enforcement, and automated deployment into a unified framework. We explore systems that accelerate network-intensive workloads, enforce adaptive security controls at runtime, and automate the provisioning of optimized and protected environments. By bridging infrastructure-as-code methodologies with in-kernel performance and security mechanisms, this research enables scalable, resilient, and secure infrastructure operations."
   points:
@@ -25,6 +44,13 @@
     - Automated infrastructure optimization through IaC
 - id: cryptographic-agility
   title: Cryptographic Agility in Cloud Environments
+  title_ko: "클라우드 환경의 암호 민첩성"
+  text_ko: "현대 클라우드 인프라는 변화하는 암호 표준에 적응하면서 안전한 통신과 규제 준수를 보장해야 합니다. 기존 서비스 메시 구조는 정적 설정과 단일 라이브러리에 의존하여 새로운 알고리즘을 도입하거나 규제 요건을 충족하는 데 한계가 있습니다. 양자 컴퓨팅의 등장으로 중단 없는 암호 전환은 필수가 되고 있습니다. 본 연구실은 동적 암호 정책 관리와 워크로드 간 투명한 라이브러리 전환을 통해 클라우드 네이티브 서비스 메시 환경에서 암호 민첩성을 실현하며, 규제 준수와 서비스 연속성을 유지하면서 계층적 제어와 양자내성 대비를 제공합니다."
+  points_ko:
+    - "세분화된 암호 정책 관리"
+    - "동적 암호 라이브러리 전환"
+    - "투명한 양자내성암호(PQC) 통합"
+    - "무중단 암호 재구성"
   image: crypto-agility.webp
   text: "Modern cloud infrastructures must ensure secure communication and compliance while adapting to evolving cryptographic standards. Traditional service mesh architectures rely on static configurations and single-library dependencies, limiting flexibility in adopting new algorithms or meeting regulatory mandates. As quantum computing emerges, seamless cryptographic transition without downtime becomes essential. Our research enables cryptographic agility in cloud-native service mesh environments through dynamic encryption policy management and transparent library switching across workloads, providing hierarchical control and post-quantum readiness while maintaining compliance and service continuity."
   points:
@@ -34,6 +60,12 @@
     - Zero-downtime cryptographic reconfiguration
 - id: ai-security
   title: Automated AI Security Framework in MLOps
+  title_ko: "MLOps AI 보안 자동화 프레임워크"
+  text_ko: "AI 기반 서비스가 확산되면서 MLOps 전 과정에서 무단 데이터 접근, 모델 추출, 프롬프트 인젝션 같은 새로운 위협이 나타나고 있습니다. 기존의 보안 통제는 동적인 학습 및 추론 파이프라인을 보호하기에는 적응력이 부족합니다. 본 연구실은 개발자의 개입 없이 데이터와 모델 보호를 통합하는 정책 기반 자동화 프레임워크를 개발합니다. 런타임 모니터링과 적응형 방어를 MLOps 워크플로에 내장하여 AI 파이프라인이 안전하고 자율적으로 운영되도록 합니다."
+  points_ko:
+    - "데이터 및 모델 파이프라인의 런타임 보호 자동화"
+    - "사이드카 기반 추론 모니터링 및 적응형 방어"
+    - "MLOps 환경을 위한 정책 기반 보안 자동화"
   image: ai-security.webp
   text: "As AI-driven services proliferate, new threats such as unauthorized data access, model extraction, and prompt injection have emerged across the MLOps lifecycle. Traditional controls lack the adaptability required to protect dynamic training and inference pipelines. Our research aims to build an automated, policy-driven framework that unifies data and model protection without developer intervention. The system embeds runtime monitoring and adaptive defense into MLOps workflows to ensure secure, autonomous operation of AI pipelines."
   points:

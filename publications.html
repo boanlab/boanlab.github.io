@@ -1,22 +1,23 @@
 ---
 title: Publications
 eyebrow: Papers
+title_ko: 논문
 permalink: /publications/
 description: International and domestic journal and conference publications of BoanLab.
 ---
 <div class="wrap sec">
 <form class="filter" id="filter" hidden>
-  <label for="q">Search title, author, or venue</label>
+  <label for="q">{% include t.html ko="제목, 저자, 학회 검색" en="Search title, author, or venue" %}</label>
   <input id="q" type="search" autocomplete="off">
-  <fieldset><legend>Show</legend>
-    <label><input type="radio" name="scope" value="" checked> All</label>
-    <label><input type="radio" name="scope" value="intl"> International</label>
-    <label><input type="radio" name="scope" value="dom"> Domestic</label>
+  <fieldset><legend>{% include t.html ko="구분" en="Show" %}</legend>
+    <label><input type="radio" name="scope" value="" checked> {% include t.html ko="전체" en="All" %}</label>
+    <label><input type="radio" name="scope" value="intl"> {% include t.html ko="국제" en="International" %}</label>
+    <label><input type="radio" name="scope" value="dom"> {% include t.html ko="국내" en="Domestic" %}</label>
   </fieldset>
   <output id="count" for="q"></output>
 </form>
-<section class="set" id="international"><h2>International journals and conferences</h2>
+<section class="set" id="international"><h2>{% include t.html ko="국제 논문지/학술대회" en="International journals and conferences" %}</h2>
 {% for y in site.data.publications_international %}<div class="year"><h3>{{ y.year }}</h3><ul class="pubs">{% for p in y.items %}{% include pub.html p=p scope="intl" %}{% endfor %}</ul></div>{% endfor %}</section>
-<section class="set" id="domestic" lang="ko"><h2>국내 논문지/학술대회</h2>
+<section class="set" id="domestic"><h2>{% include t.html ko="국내 논문지/학술대회" en="Domestic journals and conferences" %}</h2><p class="en note" lang="en">These papers were published in Korean, so titles and authors are shown as published.</p>
 {% for y in site.data.publications_domestic %}<div class="year"><h3>{{ y.year }}</h3><ul class="pubs">{% for p in y.items %}{% include pub.html p=p scope="dom" %}{% endfor %}</ul></div>{% endfor %}</section>
 </div>

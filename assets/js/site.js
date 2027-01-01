@@ -5,6 +5,16 @@ document.getElementById('theme').addEventListener('click', () => {
   try { localStorage.setItem('theme', root.dataset.theme); } catch (e) {}
 });
 
+const lang = document.getElementById('lang');
+const sync = () => lang.setAttribute('aria-label', root.lang === 'en' ? '한국어로 보기' : 'View in English');
+lang.addEventListener('click', () => {
+  root.lang = root.dataset.lang = root.lang === 'en' ? 'ko' : 'en';
+  try { localStorage.setItem('lang', root.lang); } catch (e) {}
+  sync();
+  dispatchEvent(new Event('langchange'));
+});
+sync();
+
 const menu = document.getElementById('menu');
 menu.addEventListener('click', () => {
   const open = menu.getAttribute('aria-expanded') !== 'true';
@@ -25,8 +35,11 @@ if (filter) {
       shown += ok;
     }
     for (const box of document.querySelectorAll('.year, .set')) box.hidden = !box.querySelector('.pub:not([hidden])');
-    document.getElementById('count').textContent = shown ? `${shown} publications` : 'No publications match.';
+    document.getElementById('count').textContent = root.lang === 'en'
+      ? (shown ? `${shown} publications` : 'No publications match.')
+      : (shown ? `논문 ${shown}편` : '일치하는 논문이 없습니다.');
   };
+  addEventListener('langchange', apply);
   filter.hidden = false;
   filter.addEventListener('input', apply);
   filter.addEventListener('submit', e => e.preventDefault());

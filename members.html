@@ -1,21 +1,22 @@
 ---
 title: Members
 eyebrow: People
+title_ko: 구성원
 permalink: /members/
 description: Members of the Networked Systems and Security Lab at Dankook University.
 ---
 <div class="wrap sec">
-<section class="group"><h2>Supervisor</h2>
+<section class="group"><h2>{% include t.html ko="지도교수" en="Supervisor" %}</h2>
   <div class="boss">
     <img src="{{ '/assets/img/members/jaehyun-nam.webp' | relative_url }}" alt="Jaehyun Nam" width="354" height="404">
-    <div><h3>Jaehyun Nam, Ph.D.</h3>
-      <p>Assistant Professor<br>Dept. of Computer Engineering, Dankook University</p>
-      <p>Cloud computing, 5G networking, Docker/Kubernetes, networked systems security</p>
+    <div><h3>{% include t.html ko="남재현 교수" en="Jaehyun Nam, Ph.D." %}</h3>
+      <p>{% include t.html ko="조교수" en="Assistant Professor" %}<br>{% include t.html ko="단국대학교 컴퓨터공학과" en="Dept. of Computer Engineering, Dankook University" %}</p>
+      <p>{% include t.html ko="클라우드 컴퓨팅, 5G 네트워킹, Docker/Kubernetes, 네트워크 시스템 보안" en="Cloud computing, 5G networking, Docker/Kubernetes, networked systems security" %}</p>
       <p><a href="mailto:namjh@dankook.ac.kr">namjh@dankook.ac.kr</a></p>
-      <p><a class="btn" href="{{ '/members/supervisor/' | relative_url }}">Full profile</a></p></div>
+      <p><a class="btn" href="{{ '/members/supervisor/' | relative_url }}">{% include t.html ko="프로필 보기" en="Full profile" %}</a></p></div>
   </div>
 </section>
-{% for g in site.data.members %}{% if g.people.size > 0 %}<section class="group"><h2>{{ g.group }}</h2>
-  <ul class="people">{% for m in g.people %}<li><img loading="lazy" src="{{ '/assets/img/members/' | append: m.photo | relative_url }}" alt="{{ m.name }}"><h3>{{ m.name }}</h3><p>{{ m.note }}</p></li>{% endfor %}</ul>
+{% for g in site.data.members %}{% if g.people.size > 0 %}<section class="group"><h2>{% include t.html ko=g.group_ko en=g.group %}</h2>
+  <ul class="people">{% for m in g.people %}<li><img loading="lazy" src="{{ '/assets/img/members/' | append: m.photo | relative_url }}" alt="{{ m.name }}"><h3>{% include t.html ko=m.name_ko en=m.name %}</h3><p>{{ m.note }}</p></li>{% endfor %}</ul>
 </section>{% endif %}{% endfor %}
 </div>

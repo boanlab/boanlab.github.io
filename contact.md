@@ -2,12 +2,14 @@
 title: Contact
 eyebrow: Join us
 permalink: /contact/
-lang: ko
+title_ko: 문의 및 모집
 description: BoanLab 대학원생 및 학부연구생 모집 안내
 ---
 <div class="wrap sec prose" markdown="1">
 
-<p class="btns"><a class="btn" href="mailto:boan@boanlab.com">boan@boanlab.com</a> <a class="btn line" href="https://boan.link/join">학부연구생 지원</a></p>
+<p class="btns"><a class="btn" href="mailto:boan@boanlab.com">boan@boanlab.com</a> <a class="btn line" href="https://boan.link/join">{% include t.html ko="학부연구생 지원" en="Apply as an undergraduate researcher" %}</a></p>
+
+<div class="ko" lang="ko" markdown="1">
 
 ## 대학원생 모집 안내
 
@@ -49,4 +51,50 @@ BoanLab은 혁신적이고 실용적인 연구를 추구합니다. 이를 위해
 
 ### 급여 정책
 학부연구생 및 인턴의 경우 기본적으로 급여를 미지급 하지만, 연구개발 활동에 참여하는 경우 일정 수준 지급
+
+</div>
+<div class="en" lang="en" markdown="1">
+
+## Graduate students
+
+BoanLab pursues innovative and practical research. We work closely with research institutes as well as companies, and carry out a wide range of research using cloud technologies. Through this exchange and collaboration, we aim to provide solutions to problems that industry and society face today.
+
+### Background we look for
+BoanLab values Linux (server) skills and software development skills.
+
+- Core CS courses such as data structures, algorithms, operating systems, networks, and databases are required
+- (Preferred) Experience with Linux servers and software development on Linux (C/C++, Java, Python, Go, etc.)
+
+### How to apply
+Send a CV and personal statement in any format by e-mail. We will then arrange an interview.
+
+- Please contact us early, considering the admission schedule and the internship or probation period
+- Feel free to e-mail us with questions about research or graduate school life
+- We recommend an internship of at least 3 months before admission
+- If you are unsure about your research topic, you can discuss it with the professor
+
+### Stipend
+Stipends for graduate students are set individually through a meeting each semester or year.
+
+- If you join as a graduate student after an undergraduate internship, your stipend is set before admission (yearly for Ph.D., per semester for master's students)
+- If you join without an internship, it is set after a 1–2 month probation period (yearly for Ph.D., per semester for master's students)
+- If there are no major issues with your participation in R&D, we plan to pay the maximum allowed by regulation (KRW 2.2 million per month for master's, KRW 3 million per month for Ph.D. students)
+- Substantial incentives are possible depending on research results
+
+### Scholarships
+Various scholarships are available to support incoming graduate students. Please contact us for details.
+
+## Undergraduate researchers
+
+Various scholarships are available to support incoming graduate students. Please contact us for details.
+
+### How to apply
+Send a CV and personal statement in any format by e-mail. We will then arrange an interview.
+
+- Feel free to e-mail us with questions about careers, graduate school, and so on
+
+### Stipend
+Undergraduate researchers and interns are unpaid by default, but those who take part in R&D receive a certain level of pay.
+
+</div>
 </div>

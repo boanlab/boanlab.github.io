@@ -1,21 +1,31 @@
 # 새 소식은 맨 위에 추가하세요.
 - date: 2025-12
   text: "한국정보보호학회가 주관한 'MobiSec 2025'에서 Best Poster Award 수상"
+  text_en: "Best Poster Award at MobiSec 2025, hosted by KIISC"
 - date: 2025-11
   text: "한국정보처리학회가 주관한 'Annual Conference of KIPS (ACK) 2025'에서 한국지능정보사회진흥원(NIA) 원장상 수상"
+  text_en: "President Award of the National Information Society Agency (NIA) at the Annual Conference of KIPS (ACK) 2025"
 - date: 2025-10
   text: "한국통신학회가 주관한 'International Conference on ICT Convergence (ICTC) 2025'에서 Best Paper Award 수상"
+  text_en: "Best Paper Award at the International Conference on ICT Convergence (ICTC) 2025, hosted by KICS"
 - date: 2025-05
   text: "한국정보처리학회가 주관한 'Annual Symposium of KIPS (ASK) 2025'에서 한국전자통신연구원(ETRI) 원장상 수상"
+  text_en: "President Award of the Electronics and Telecommunications Research Institute (ETRI) at the Annual Symposium of KIPS (ASK) 2025"
 - date: 2024-12
   text: "한국정보보호학회가 주관한 'MobiSec 2024'에서 Best Student Poster Award 수상"
+  text_en: "Best Student Poster Award at MobiSec 2024, hosted by KIISC"
 - date: 2024-11
   text: "한국정보처리학회가 주관한 'Annual Conference of KIPS (ACK) 2024'에서 한국인터넷진흥원(KISA) 원장상 수상"
+  text_en: "President Award of the Korea Internet & Security Agency (KISA) at the Annual Conference of KIPS (ACK) 2024"
 - date: 2024-05
   text: "한국정보처리학회가 주관한 'Annual Symposium of KIPS (ASK) 2024'에서 정보통신산업진흥원(NIPA) 원장상 수상"
+  text_en: "President Award of the National IT Industry Promotion Agency (NIPA) at the Annual Symposium of KIPS (ASK) 2024"
 - date: 2023-10
   text: "국가정보원이 주최하고 한국사이버안보학회가 주관한 '2023 사이버안보 논문 공모전'에서 대상 (기술 분야) 수상"
+  text_en: "Grand Prize (technology track) in the 2023 Cyber Security Paper Award, hosted by the National Intelligence Service and organized by KACS"
 - date: 2022-09
   text: "국가정보원이 주최하고 한국정보보호학회와 정보세계정치학회가 주관한 '2022 사이버안보 논문 공모전'에서 우수상 수상"
+  text_en: "Excellence Prize in the 2022 Cyber Security Paper Award, hosted by the National Intelligence Service and organized by KIISC and the Korean Association for Information and World Politics"
 - date: 2022-09
   text: "단국대학교 컴퓨터공학과 네트워크 시스템 및 보안 연구실 오픈"
+  text_en: "The Networked Systems and Security Lab opened in the Department of Computer Engineering, Dankook University"

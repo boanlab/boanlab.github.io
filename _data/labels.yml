@@ -1,0 +1,20 @@
+# 논문 목록에서 쓰는 구분과 수상명의 한국어/영어 표기
+Conference: { ko: 국제 학술대회, en: Conference }
+SCIE Journal: { ko: SCIE 저널, en: SCIE Journal }
+Poster: { ko: 포스터, en: Poster }
+Fast Abstract: { ko: Fast Abstract, en: Fast Abstract }
+Extended Abstract: { ko: Extended Abstract, en: Extended Abstract }
+학술대회: { ko: 학술대회, en: Conference }
+논문지: { ko: 논문지, en: Journal }
+학회지: { ko: 학회지, en: Magazine }
+"우수논문상": { ko: "우수논문상", en: "Outstanding Paper Award" }
+"동상": { ko: "동상", en: "Bronze Prize" }
+"우수발표논문상": { ko: "우수발표논문상", en: "Outstanding Presentation Award" }
+"한국지능정보사회진흥원 원장상": { ko: "한국지능정보사회진흥원 원장상", en: "President Award of NIA" }
+"한국전자통신연구원 원장상": { ko: "한국전자통신연구원 원장상", en: "President Award of ETRI" }
+"한국인터넷진흥원 원장상": { ko: "한국인터넷진흥원 원장상", en: "President Award of KISA" }
+"정보통신산업진흥원 원장상": { ko: "정보통신산업진흥원 원장상", en: "President Award of NIPA" }
+"우수상": { ko: "우수상", en: "Excellence Prize" }
+"장려상": { ko: "장려상", en: "Encouragement Prize" }
+"학부생부문 우수상": { ko: "학부생부문 우수상", en: "Excellence Prize, Undergraduate Track" }
+"행정자치부 장관상": { ko: "행정자치부 장관상", en: "Minister of the Interior Award" }
