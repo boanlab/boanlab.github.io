@@ -1,4 +1,5 @@
 - { title: Overview, url: /solidcloud/ }
-- { title: Features, url: /solidcloud/features/ }
-- { title: Use Cases, url: /solidcloud/use-cases/ }
+- { title: SOLID Cloud, url: /solidcloud/cloud/ }
+- { title: SOLID LLM, url: /solidcloud/llm/ }
+- { title: SOLID GPU, url: /solidcloud/gpu/ }
 - { title: Support, url: /solidcloud/support/ }

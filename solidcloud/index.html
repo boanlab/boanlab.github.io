@@ -1,18 +1,26 @@
 ---
 brand: solid
-title: SOLID Cloud Platform @ DKU
+title: SOLID Cloud 3.0
 hero: true
 permalink: /solidcloud/
-description: 단국대학교 학생들이 가상머신과 쿠버네티스 클러스터를 자유롭게 활용할 수 있는 사설 클라우드 플랫폼
+description: 단국대학교 학생들을 위한 클라우드와 AI 플랫폼. SOLID Cloud, SOLID LLM, SOLID GPU
 ---
 <section class="hero"><div class="wrap">
   <div>
-    <p class="eyebrow">SOLID Cloud Platform @ DKU</p>
-    <h1>{% include t.html ko="단국대 학생들을 위한<br>클라우드." en="The Cloud for Dankook Students." %}</h1>
-    <p class="sub">{% include t.html ko="가상머신과 쿠버네티스 클러스터를 수업, 실습, 프로젝트에 자유롭게 활용하세요." en="Use virtual machines and Kubernetes clusters freely for classes, practice, and projects." %}</p>
-    <p class="btns"><a class="btn" href="https://drive.google.com/file/d/19fAbmYU-Vs6se9yFEE_pA2JiZ4BysOwC/view?usp=sharing">{% include t.html ko="사용자 설명서" en="User Guide" %}</a> <a class="btn line" href="{{ '/solidcloud/features/' | relative_url }}">{% include t.html ko="주요 기능" en="Key Features" %}</a></p>
+    <p class="eyebrow">Cloud · LLM · GPU @ DKU</p>
+    <h1>SOLID Cloud <em>3.0</em></h1>
+    <p class="sub">{% include t.html ko="단국대 학생들을 위한 클라우드와 AI 플랫폼입니다. 가상머신, 생성형 AI, GPU를 수업과 실습, 프로젝트에 활용하세요." en="A cloud and AI platform for Dankook students. Use virtual machines, generative AI, and GPUs for classes, practice, and projects." %}</p>
+    <p class="btns"><a class="btn" href="#services">{% include t.html ko="서비스 보기" en="See the Services" %}</a> <a class="btn line" href="{{ '/solidcloud/support/' | relative_url }}">{% include t.html ko="설명서" en="Guides" %}</a></p>
   </div>
   <div class="shot"><img src="{{ '/assets/img/solid/console.webp' | relative_url }}" width="1280" height="473" alt="가상머신 관리 대시보드와 콘솔 화면"></div>
+</div></section>
+<section class="band" id="services"><div class="wrap">
+  <h2>{% include t.html ko="세 가지 서비스" en="Three Services" %}</h2>
+  <ul class="cards three-up links">
+    <li><a href="{{ '/solidcloud/cloud/' | relative_url }}"><p class="step">SOLID Cloud</p><h3>{% include t.html ko="내 가상머신을 직접 만듭니다" en="Create Your Own Virtual Machines" %}</h3><p>{% include t.html ko="할당된 자원 안에서 가상머신을 만들고, 웹 콘솔이나 SSH로 접속합니다." en="Create virtual machines within your quota and connect through a web console or SSH." %}</p></a></li>
+    <li><a href="{{ '/solidcloud/llm/' | relative_url }}"><p class="step">SOLID LLM</p><h3>{% include t.html ko="문서까지 완성하는 생성형 AI" en="Generative AI That Finishes the Document" %}</h3><p>{% include t.html ko="첨부한 자료를 근거로 답하고, 보고서와 발표자료까지 만듭니다." en="It answers from the files you attach and produces reports and slides." %}</p></a></li>
+    <li><a href="{{ '/solidcloud/gpu/' | relative_url }}"><p class="step">SOLID GPU</p><h3>{% include t.html ko="필요한 만큼 나눠 쓰는 GPU" en="GPUs Shared in the Size You Need" %}</h3><p>{% include t.html ko="Jupyter, VS Code, 터미널을 GPU와 함께 바로 실행합니다." en="Open Jupyter, VS Code, or a terminal with a GPU right away." %}</p></a></li>
+  </ul>
 </div></section>
 <section class="band"><div class="wrap">
   <h2>{% include t.html ko="소개" en="Overview" %}</h2>
@@ -21,16 +29,4 @@ description: 단국대학교 학생들이 가상머신과 쿠버네티스 클러
     <li>{% include t.html ko="서버·스토리지·네트워크 등 클라우드 인프라를 직접 구성하여 AWS, GCP, Azure와 유사한 환경 제공" en="Provides an environment similar to AWS, GCP, and Azure on our own servers, storage, and network" %}</li>
     <li>{% include t.html ko="학생들이 가상머신, 쿠버네티스 클러스터 등을 자유롭게 활용할 수 있는 사설 클라우드 플랫폼 운영" en="Operates a private cloud platform where students can freely use virtual machines, Kubernetes clusters, and more" %}</li>
   </ul>
-</div></section>
-<section class="band"><div class="wrap">
-  <h2>{% include t.html ko="목표" en="Goals" %}</h2>
-  <ul class="cards three-up">
-    <li><h3>{% include t.html ko="사용자 친화적인 가상머신 관리 환경 제공" en="User-Friendly Virtual Machine Management" %}</h3><p>{% include t.html ko="학생들이 개별적으로 다양한 개발 및 운영 환경을 구축하고 실습할 수 있는 웹 기반 관리 환경 제공" en="A web-based environment where each student can build and practice with a variety of development and operations setups" %}</p></li>
-    <li><h3>{% include t.html ko="웹 기반 통합 개발 환경 제공" en="Web-Based Integrated Development Environment" %}</h3><p>{% include t.html ko="다양한 개발 도구와 컴파일러가 사전 설치된 환경을 제공하여 개발 환경 구축 부담 최소화" en="Development tools and compilers come preinstalled, minimizing setup work" %}</p></li>
-    <li><h3>{% include t.html ko="클라우드 인프라 운영 기회 제공" en="Hands-On Cloud Infrastructure Operations" %}</h3><p>{% include t.html ko="자체 클라우드 인프라를 통해 클라우드 시스템 전반에 걸친 운영 경험을 쌓을 수 있는 기회 제공" en="Our own cloud infrastructure gives students operational experience across the whole cloud system" %}</p></li>
-  </ul>
-</div></section>
-<section class="band"><div class="wrap">
-  <h2>{% include t.html ko="관련 서비스" en="Related Services" %}</h2>
-  <p class="btns after"><a class="btn line" href="https://boanlab.github.io/gShare/">SOLID GPU (gShare)</a> <a class="btn line" href="https://boanlab.github.io/KloudChat/">SOLID LLM (KloudChat)</a></p>
 </div></section>

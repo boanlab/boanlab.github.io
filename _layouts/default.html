@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-{% if page.brand == "solid" %}{% assign nav = site.data.solid_nav %}{% else %}{% assign nav = site.data.nav %}{% endif %}{% capture t %}{% if page.hero %}{{ page.title }}{% elsif page.brand == "solid" %}{{ page.title }} | SOLID Cloud{% elsif page.title %}{{ page.title }} | {{ site.title }}{% else %}{{ site.title }} | {{ site.tagline }}{% endif %}{% endcapture %}
+{% if page.brand == "solid" %}{% assign nav = site.data.solid_nav %}{% else %}{% assign nav = site.data.nav %}{% endif %}{% capture t %}{% if page.hero %}{{ page.title }}{% elsif page.brand == "solid" %}{{ page.title }} | SOLID Cloud 3.0{% elsif page.title %}{{ page.title }} | {{ site.title }}{% else %}{{ site.title }} | {{ site.tagline }}{% endif %}{% endcapture %}
 <title>{{ t }}</title>
 <meta name="description" content="{{ page.description | default: site.description | escape }}">
 <link rel="canonical" href="{{ page.url | absolute_url }}">
@@ -22,7 +22,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <div class="wrap">
-    {% if page.brand == "solid" %}<a class="logo word" href="{{ '/solidcloud/' | relative_url }}">SOLID Cloud <small>@ DKU</small></a>{% else %}<a class="logo" href="{{ '/' | relative_url }}"><img src="{{ '/assets/img/logo.png' | relative_url }}" width="640" height="165" alt="BoanLab, Networked Systems and Security Lab"></a>{% endif %}
+    {% if page.brand == "solid" %}<a class="logo word" href="{{ '/solidcloud/' | relative_url }}">SOLID Cloud 3.0 <small>@ DKU</small></a>{% else %}<a class="logo" href="{{ '/' | relative_url }}"><img src="{{ '/assets/img/logo.png' | relative_url }}" width="640" height="165" alt="BoanLab, Networked Systems and Security Lab"></a>{% endif %}
     <nav id="nav" aria-label="Main">
       {% for n in nav %}<a href="{{ n.url | relative_url }}"{% if page.url == n.url or page.parent_url == n.url %} aria-current="page"{% endif %}>{{ n.title }}</a>
       {% endfor %}{% if page.brand == "solid" %}<a class="sc-menu" href="{{ '/' | relative_url }}">BoanLab</a>{% else %}<a class="sc-menu" href="{{ '/kloudzone/' | relative_url }}">KloudZone</a><a class="sc-menu" href="{{ '/solidcloud/' | relative_url }}">SOLID Cloud</a>{% endif %}
@@ -43,7 +43,7 @@
   <div class="wrap">
     <div class="cols">
       <div><strong>{% include t.html ko="네트워크 시스템 및 보안 연구실" en="Networked Systems and Security Lab" %}</strong><p>{% include t.html ko="단국대학교 컴퓨터공학과" en="Dept. of Computer Engineering, Dankook University" %}<br>{% include t.html ko="(16890) 경기도 용인시 수지구 죽전로 152" en="152 Jukjeon-ro, Suji-gu, Yongin-si, Gyeonggi-do, 16890, Republic of Korea" %}</p></div>
-      <div class="two"><h2>{% if page.brand == "solid" %}SOLID Cloud{% else %}Lab{% endif %}</h2>{% for n in nav %}{% if n.url != "/contact/" %}<a href="{{ n.url | relative_url }}">{{ n.title }}</a>{% endif %}{% endfor %}</div>
+      <div class="two"><h2>{% if page.brand == "solid" %}SOLID Cloud 3.0{% else %}Lab{% endif %}</h2>{% for n in nav %}{% if n.url != "/contact/" %}<a href="{{ n.url | relative_url }}">{{ n.title }}</a>{% endif %}{% endfor %}</div>
       <div><h2>Platform</h2><a href="{{ '/kloudzone/' | relative_url }}">KloudZone</a><a href="{{ '/solidcloud/' | relative_url }}">SOLID Cloud</a><a href="https://boanlab.github.io/gShare/">SOLID GPU (gShare)</a><a href="https://boanlab.github.io/KloudChat/">SOLID LLM (KloudChat)</a></div>
       <div><h2>Contact</h2><a href="{{ '/contact/' | relative_url }}">{% include t.html ko="모집 안내" en="Join Us" %}</a><a href="mailto:{{ site.email }}">{{ site.email }}</a><a href="https://github.com/boanlab">github.com/boanlab</a></div>
     </div>
