@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KZ-03 · KloudZone</title>
+<meta name="description" content="KZ-03 — 암호 사용 현황 가시성. 지금 어떤 암호를 쓰는지, 한눈에 봅니다.">
+<link rel="stylesheet" href="../assets/style.css">
+<script>try{var t=localStorage.getItem("kz-theme");if(t)document.documentElement.setAttribute("data-theme",t);var l=localStorage.getItem("kz-lang");if(l==="en")document.documentElement.setAttribute("lang","en");}catch(e){}</script>
+</head>
+<body>
+<script src="../assets/icons.js"></script>
+
+<div class="nav">
+  <div class="inner">
+    <a class="brand" href="../index.html"><span class="mk" aria-hidden="true"></span>KloudZone</a>
+    <nav aria-label="주요 메뉴">
+      <a href="../technology.html">Technology</a>
+      <div class="navitem"><a class="ddtrigger on" href="../products.html">Products<span class="caret" aria-hidden="true">▾</span></a><div class="dropdown" role="menu"><div class="ddcols"><div class="ddcol"><h5 data-en="Cloud Division">클라우드 부문</h5><a class="dditem" href="../products/kloudhub.html"><span class="n">KloudHub</span><span class="r" data-en="Multi-cloud management">멀티 클라우드 통합 관리</span></a><a class="dditem" href="../products/kloudview.html"><span class="n">KloudView</span><span class="r" data-en="Infrastructure monitoring">인프라 모니터링 · 운영</span></a><a class="dditem" href="../products/kz-01.html"><span class="n">KZ-01</span><span class="r" data-en="Runtime visibility">런타임 가시성</span></a><a class="dditem" href="../products/kz-02.html"><span class="n">KZ-02</span><span class="r" data-en="Runtime threat prevention">런타임 위협 차단</span></a><a class="dditem" href="../products/kz-03.html"><span class="n">KZ-03</span><span class="r" data-en="Cryptography visibility">암호 사용 현황 가시성</span></a><a class="dditem" href="../products/kz-04.html"><span class="n">KZ-04</span><span class="r" data-en="Zero-downtime crypto migration">무중단 암호 전환 · PQC</span></a></div><div class="ddcol"><h5 data-en="AI Division">AI 부문</h5><a class="dditem" href="../products/kloudchat.html"><span class="n">KloudChat</span><span class="r" data-en="Self-hosted generative AI">자체 호스팅 생성형 AI</span></a><a class="dditem" href="../products/kz-05.html"><span class="n">KZ-05</span><span class="r" data-en="AI agent runtime security">AI 에이전트 런타임 보안</span></a><a class="dditem" href="../products/gshare.html"><span class="n">gShare</span><span class="r" data-en="GPU sharing on Kubernetes">쿠버네티스 GPU 공유</span></a><a class="dditem" href="../products/kz-06.html"><span class="n">KZ-06</span><span class="r" data-en="GPU interference observability">GPU 성능 간섭 관측</span></a></div></div><a class="ddfoot" href="../products.html" data-en="All products →">전체 제품 보기 →</a></div></div>
+      <a href="../services.html">Services</a>
+      <a href="../use-cases.html">Use Cases</a>
+      <div class="navitem"><a class="ddtrigger" href="../resources.html">Resources<span class="caret" aria-hidden="true">▾</span></a><div class="dropdown one" role="menu"><div class="ddcols"><div class="ddcol"><h5 data-en="Manuals">솔루션 매뉴얼</h5><a class="dditem" href="https://boanlab.github.io/KloudChat" data-en-href="https://boanlab.github.io/KloudChat/en" target="_blank" rel="noopener"><span class="n" data-en="KloudChat manual">KloudChat 매뉴얼</span><span class="r" data-en="Self-hosted generative AI">자체 호스팅 생성형 AI</span></a><a class="dditem" href="https://boanlab.github.io/gShare" data-en-href="https://boanlab.github.io/gShare/en" target="_blank" rel="noopener"><span class="n" data-en="gShare manual">gShare 매뉴얼</span><span class="r" data-en="GPU sharing on Kubernetes">쿠버네티스 GPU 공유</span></a></div></div><a class="ddfoot" href="../resources.html" data-en="All resources →">자료실 전체 보기 →</a></div></div>
+      <div class="navitem"><a class="ddtrigger" href="../about.html">About Us<span class="caret" aria-hidden="true">▾</span></a><div class="dropdown one" role="menu"><div class="ddcols"><div class="ddcol"><h5 data-en="About KloudZone">KloudZone 소개</h5><a class="dditem" href="../about.html"><span class="n">About Us</span><span class="r" data-en="Who we are">팀 소개</span></a><a class="dditem" href="../leadership.html"><span class="n">Leadership</span><span class="r" data-en="Who owns what">전체·제품별 책임자</span></a><a class="dditem" href="../careers.html"><span class="n">Careers</span><span class="r" data-en="Join the team">함께할 사람을 찾습니다</span></a></div></div></div></div>
+    </nav>
+    <div class="right">
+      <button class="themebtn" id="langbtn" type="button" aria-label="언어 전환 / language">EN</button>
+      <button class="themebtn" id="themebtn" type="button" aria-label="테마 전환">◐</button>
+      <button class="themebtn menubtn" id="menubtn" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobilemenu">☰</button>
+    </div>
+  </div>
+  <nav class="mobilemenu" id="mobilemenu" aria-label="모바일 메뉴">
+    <a href="../technology.html">Technology</a>
+    <a href="../products.html" class="on">Products</a>
+    <a href="../services.html">Services</a>
+    <a href="../use-cases.html">Use Cases</a>
+    <a href="../resources.html">Resources</a>
+    <a class="mmsub" href="https://boanlab.github.io/KloudChat" data-en-href="https://boanlab.github.io/KloudChat/en" target="_blank" rel="noopener" data-en="KloudChat manual ↗">KloudChat 매뉴얼 ↗</a>
+    <a class="mmsub" href="https://boanlab.github.io/gShare" data-en-href="https://boanlab.github.io/gShare/en" target="_blank" rel="noopener" data-en="gShare manual ↗">gShare 매뉴얼 ↗</a>
+    <a href="../about.html">About Us</a>
+    <a class="mmsub" href="../leadership.html">리더십</a>
+    <a class="mmsub" href="../careers.html">채용</a>
+  </nav>
+</div>
+
+<main id="app">
+<div class="page active" id="page-product">
+  <div class="phero c">
+    <div class="wrap">
+      <a class="back" href="../products.html" data-en="&larr; All products">&larr; 전체 제품</a>
+      <div class="pd-top">
+        <span class="bico"><svg class="ic"><use href="#ic-scan"/></svg></span>
+        <div>
+          <div class="dom"><span class="sw"></span><span data-en="Cloud Division">클라우드 부문</span></div>
+          <h1>KZ-03</h1>
+        </div>
+      </div>
+      <div class="tl" data-en="Cryptography usage visibility">암호 사용 현황 가시성</div>
+      <div class="tags"><span class="chip ob" data-en="Visibility">가시성</span></div>
+    </div>
+  </div>
+  <div class="pbody">
+    <div class="wrap">
+      <div class="pap">
+        <div class="pblock reveal"><div class="h" data-en="The problem">해결하는 과제</div><p data-en="“Which cryptography does our system use?” — surprisingly few teams can answer with confidence.">“우리 시스템이 어떤 암호를 쓰고 있나?”에 자신 있게 답하는 조직은 의외로 드뭅니다.</p></div>
+        <div class="pblock reveal"><div class="h" data-en="Our approach">접근 방식</div><p data-en="Without touching the application, we collect how cryptography is used in&nbsp;transit and at&nbsp;rest, across many languages and environments.">애플리케이션을 고치지 않고, 통신과 저장 과정의 암호 사용 현황을 그대로 수집합니다. 여러&nbsp;언어·환경을 폭넓게 지원합니다.</p></div>
+      </div>
+      <div class="feat"><div class="fitem reveal"><b data-en="<span class=&quot;fn&quot;>01</span>In transit"><span class="fn">01</span>통신 구간</b><span data-en="Cipher, key exchange and certificate expiry.">암호 방식과 인증서 만료까지 파악합니다.</span></div><div class="fitem reveal"><b data-en="<span class=&quot;fn&quot;>02</span>At rest"><span class="fn">02</span>저장 구간</b><span data-en="How data is protected in&nbsp;storage.">어떤 방식으로 데이터를 보호하는지 확인합니다.</span></div><div class="fitem reveal"><b data-en="<span class=&quot;fn&quot;>03</span>Posture report"><span class="fn">03</span>현황 리포트</b><span data-en="Pinpoint where migration is needed.">전환이 필요한 지점을 짚어 드립니다.</span></div><div class="fitem reveal"><b data-en="<span class=&quot;fn&quot;>04</span>Non-intrusive"><span class="fn">04</span>비침투 수집</b><span data-en="No&nbsp;burden on&nbsp;the running service.">서비스에 부담을 주지 않습니다.</span></div></div>
+      <div class="related"><span class="rlabel" data-en="See also">함께 보기</span><a class="rchip" href="../products/kz-04.html"><svg class="ic"><use href="#ic-lock"/></svg>KZ-04</a><a class="rchip" href="../products/kz-01.html"><svg class="ic"><use href="#ic-observe"/></svg>KZ-01</a><a class="rchip" href="../products/kz-02.html"><svg class="ic"><use href="#ic-protect"/></svg>KZ-02</a></div>
+    </div>
+  </div>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div class="fbrand">
+        <a class="brand" href="../index.html"><span class="mk" aria-hidden="true"></span>KloudZone</a>
+        <p data-en="Secure cloud and AI, with zero downtime.">클라우드와 AI를, 중단 없이 안전하게.</p>
+        <div class="fnav"><a href="../technology.html">Technology</a><a href="../products.html">Products</a><a href="../services.html">Services</a><a href="../use-cases.html">Use Cases</a><a href="../resources.html">Resources</a><a href="../about.html">About Us</a><a href="../leadership.html">Leadership</a><a href="../careers.html">Careers</a></div>
+      </div>
+      <div><h4 data-en="Cloud Division">클라우드 부문</h4><a href="../products/kloudhub.html">KloudHub</a><a href="../products/kloudview.html">KloudView</a><a href="../products/kz-01.html">KZ-01</a><a href="../products/kz-02.html">KZ-02</a><a href="../products/kz-03.html">KZ-03</a><a href="../products/kz-04.html">KZ-04</a></div>
+      <div><h4 data-en="AI Division">AI 부문</h4><a href="../products/kloudchat.html">KloudChat</a><a href="../products/kz-05.html">KZ-05</a><a href="../products/gshare.html">gShare</a><a href="../products/kz-06.html">KZ-06</a></div>
+      <div><h4>Resources</h4><a href="https://boanlab.github.io/KloudChat" data-en-href="https://boanlab.github.io/KloudChat/en" target="_blank" rel="noopener" data-en="KloudChat manual ↗">KloudChat 매뉴얼 ↗</a><a href="https://boanlab.github.io/gShare" data-en-href="https://boanlab.github.io/gShare/en" target="_blank" rel="noopener" data-en="gShare manual ↗">gShare 매뉴얼 ↗</a></div>
+    </div>
+    <div class="fbot">
+      <span>© 2026 KloudZone · BoanLab @ DKU</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/site.js"></script>
+</body>
+</html>

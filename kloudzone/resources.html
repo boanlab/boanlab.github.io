@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-en="Resources · KloudZone">자료실 · KloudZone</title>
+<meta name="description" content="제품을 설치하고 운영하는 방법을 담은 매뉴얼. KloudChat·gShare 문서 사이트를 공개합니다.">
+<link rel="stylesheet" href="assets/style.css">
+<script>try{var t=localStorage.getItem("kz-theme");if(t)document.documentElement.setAttribute("data-theme",t);var l=localStorage.getItem("kz-lang");if(l==="en")document.documentElement.setAttribute("lang","en");}catch(e){}</script>
+</head>
+<body>
+<script src="assets/icons.js"></script>
+
+<div class="nav">
+  <div class="inner">
+    <a class="brand" href="index.html"><span class="mk" aria-hidden="true"></span>KloudZone</a>
+    <nav aria-label="주요 메뉴">
+      <a href="technology.html">Technology</a>
+      <div class="navitem"><a class="ddtrigger" href="products.html">Products<span class="caret" aria-hidden="true">▾</span></a><div class="dropdown" role="menu"><div class="ddcols"><div class="ddcol"><h5 data-en="Cloud Division">클라우드 부문</h5><a class="dditem" href="products/kloudhub.html"><span class="n">KloudHub</span><span class="r" data-en="Multi-cloud management">멀티 클라우드 통합 관리</span></a><a class="dditem" href="products/kloudview.html"><span class="n">KloudView</span><span class="r" data-en="Infrastructure monitoring">인프라 모니터링 · 운영</span></a><a class="dditem" href="products/kz-01.html"><span class="n">KZ-01</span><span class="r" data-en="Runtime visibility">런타임 가시성</span></a><a class="dditem" href="products/kz-02.html"><span class="n">KZ-02</span><span class="r" data-en="Runtime threat prevention">런타임 위협 차단</span></a><a class="dditem" href="products/kz-03.html"><span class="n">KZ-03</span><span class="r" data-en="Cryptography visibility">암호 사용 현황 가시성</span></a><a class="dditem" href="products/kz-04.html"><span class="n">KZ-04</span><span class="r" data-en="Zero-downtime crypto migration">무중단 암호 전환 · PQC</span></a></div><div class="ddcol"><h5 data-en="AI Division">AI 부문</h5><a class="dditem" href="products/kloudchat.html"><span class="n">KloudChat</span><span class="r" data-en="Self-hosted generative AI">자체 호스팅 생성형 AI</span></a><a class="dditem" href="products/kz-05.html"><span class="n">KZ-05</span><span class="r" data-en="AI agent runtime security">AI 에이전트 런타임 보안</span></a><a class="dditem" href="products/gshare.html"><span class="n">gShare</span><span class="r" data-en="GPU sharing on Kubernetes">쿠버네티스 GPU 공유</span></a><a class="dditem" href="products/kz-06.html"><span class="n">KZ-06</span><span class="r" data-en="GPU interference observability">GPU 성능 간섭 관측</span></a></div></div><a class="ddfoot" href="products.html" data-en="All products →">전체 제품 보기 →</a></div></div>
+      <a href="services.html">Services</a>
+      <a href="use-cases.html">Use Cases</a>
+      <div class="navitem"><a class="ddtrigger on" href="resources.html">Resources<span class="caret" aria-hidden="true">▾</span></a><div class="dropdown one" role="menu"><div class="ddcols"><div class="ddcol"><h5 data-en="Manuals">솔루션 매뉴얼</h5><a class="dditem" href="https://boanlab.github.io/KloudChat" data-en-href="https://boanlab.github.io/KloudChat/en" target="_blank" rel="noopener"><span class="n" data-en="KloudChat manual">KloudChat 매뉴얼</span><span class="r" data-en="Self-hosted generative AI">자체 호스팅 생성형 AI</span></a><a class="dditem" href="https://boanlab.github.io/gShare" data-en-href="https://boanlab.github.io/gShare/en" target="_blank" rel="noopener"><span class="n" data-en="gShare manual">gShare 매뉴얼</span><span class="r" data-en="GPU sharing on Kubernetes">쿠버네티스 GPU 공유</span></a></div></div><a class="ddfoot" href="resources.html" data-en="All resources →">자료실 전체 보기 →</a></div></div>
+      <div class="navitem"><a class="ddtrigger" href="about.html">About Us<span class="caret" aria-hidden="true">▾</span></a><div class="dropdown one" role="menu"><div class="ddcols"><div class="ddcol"><h5 data-en="About KloudZone">KloudZone 소개</h5><a class="dditem" href="about.html"><span class="n">About Us</span><span class="r" data-en="Who we are">팀 소개</span></a><a class="dditem" href="leadership.html"><span class="n">Leadership</span><span class="r" data-en="Who owns what">전체·제품별 책임자</span></a><a class="dditem" href="careers.html"><span class="n">Careers</span><span class="r" data-en="Join the team">함께할 사람을 찾습니다</span></a></div></div></div></div>
+    </nav>
+    <div class="right">
+      <button class="themebtn" id="langbtn" type="button" aria-label="언어 전환 / language">EN</button>
+      <button class="themebtn" id="themebtn" type="button" aria-label="테마 전환">◐</button>
+      <button class="themebtn menubtn" id="menubtn" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobilemenu">☰</button>
+    </div>
+  </div>
+  <nav class="mobilemenu" id="mobilemenu" aria-label="모바일 메뉴">
+    <a href="technology.html">Technology</a>
+    <a href="products.html">Products</a>
+    <a href="services.html">Services</a>
+    <a href="use-cases.html">Use Cases</a>
+    <a href="resources.html" class="on">Resources</a>
+    <a class="mmsub" href="https://boanlab.github.io/KloudChat" data-en-href="https://boanlab.github.io/KloudChat/en" target="_blank" rel="noopener" data-en="KloudChat manual ↗">KloudChat 매뉴얼 ↗</a>
+    <a class="mmsub" href="https://boanlab.github.io/gShare" data-en-href="https://boanlab.github.io/gShare/en" target="_blank" rel="noopener" data-en="gShare manual ↗">gShare 매뉴얼 ↗</a>
+    <a href="about.html">About Us</a>
+    <a class="mmsub" href="leadership.html">리더십</a>
+    <a class="mmsub" href="careers.html">채용</a>
+  </nav>
+</div>
+
+<main id="app">
+<div class="page active" id="page-resources">
+  <section>
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="eyebrow">Resources</div>
+        <h2 data-en="How to&nbsp;install it, and how to&nbsp;run it.">설치하고 운영하는 방법이 모두 있습니다.</h2>
+        <p data-en="Step-by-step guides for installing and running each product.<br>Read them before you adopt, and keep them open while you operate.">제품을 직접 설치하고 운영하는 데 필요한 내용을 단계별로 정리했습니다.<br>도입 전에 미리 살펴보고, 운영 중에는 곁에 두고 보는 문서입니다.</p>
+      </div>
+      <div class="solgrid two"><div class="sol reveal"><div class="top"><span class="ico"><svg class="ic"><use href="#ic-chat"/></svg></span><span class="no">01</span></div><h3>KloudChat</h3><p data-en="Covers deploying for real users, configuration, system architecture, and development.">실사용 환경 배포와 설정, 시스템 구조, 개발·기여 방법을 다룹니다.</p><div class="dlinks"><a class="textlink" href="https://boanlab.github.io/KloudChat" data-en-href="https://boanlab.github.io/KloudChat/en" target="_blank" rel="noopener"><span data-en="KloudChat manual">KloudChat 매뉴얼</span> <svg class="ic"><use href="#ic-arrow"/></svg></a><a class="rchip" href="products/kloudchat.html" data-en="Product page">제품 페이지</a></div></div><div class="sol reveal"><div class="top"><span class="ico"><svg class="ic"><use href="#ic-gpu"/></svg></span><span class="no">02</span></div><h3>gShare</h3><p data-en="Covers building the cluster, fractional and exclusive GPU allocation, and managing organizations, users and usage.">클러스터 구축부터 GPU 분할·전용 할당, 조직·사용자 관리와 사용량 정산까지 다룹니다.</p><div class="dlinks"><a class="textlink" href="https://boanlab.github.io/gShare" data-en-href="https://boanlab.github.io/gShare/en" target="_blank" rel="noopener"><span data-en="gShare manual">gShare 매뉴얼</span> <svg class="ic"><use href="#ic-arrow"/></svg></a><a class="rchip" href="products/gshare.html" data-en="Product page">제품 페이지</a></div></div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="eyebrow">Open Source</div>
+        <h2 data-en="Code and docs, in&nbsp;the same place.">코드와 문서를 한자리에.</h2>
+        <p data-en="We publish our core technology on&nbsp;GitHub, and the documentation lives beside the code it describes.">핵심 기술을 GitHub에 공개하고, 문서는 그 코드 바로 옆에 둡니다. 누구나 열어 확인할 수 있습니다.</p>
+      </div>
+      <div style="margin-top:28px"><a class="textlink" href="https://github.com/boanlab" target="_blank" rel="noopener"><span data-en="Open-source projects">오픈소스 프로젝트</span> <svg class="ic"><use href="#ic-arrow"/></svg></a></div>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="wrap reveal">
+      <h2 data-en="Questions the docs don’t answer?">문서를 보다 궁금한 점이 생겼나요?</h2>
+      <p data-en="For adoption or partnership, email us at <a href='mailto:contact@kloud.zone' class='maillink'>contact@kloud.zone</a>.">도입 상담과 협업 제안은 <a href="mailto:contact@kloud.zone" class="maillink">contact@kloud.zone</a>으로 편하게 메일 주세요.</p>
+    </div>
+  </section>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div class="fbrand">
+        <a class="brand" href="index.html"><span class="mk" aria-hidden="true"></span>KloudZone</a>
+        <p data-en="Secure cloud and AI, with zero downtime.">클라우드와 AI를, 중단 없이 안전하게.</p>
+        <div class="fnav"><a href="technology.html">Technology</a><a href="products.html">Products</a><a href="services.html">Services</a><a href="use-cases.html">Use Cases</a><a href="resources.html">Resources</a><a href="about.html">About Us</a><a href="leadership.html">Leadership</a><a href="careers.html">Careers</a></div>
+      </div>
+      <div><h4 data-en="Cloud Division">클라우드 부문</h4><a href="products/kloudhub.html">KloudHub</a><a href="products/kloudview.html">KloudView</a><a href="products/kz-01.html">KZ-01</a><a href="products/kz-02.html">KZ-02</a><a href="products/kz-03.html">KZ-03</a><a href="products/kz-04.html">KZ-04</a></div>
+      <div><h4 data-en="AI Division">AI 부문</h4><a href="products/kloudchat.html">KloudChat</a><a href="products/kz-05.html">KZ-05</a><a href="products/gshare.html">gShare</a><a href="products/kz-06.html">KZ-06</a></div>
+      <div><h4>Resources</h4><a href="https://boanlab.github.io/KloudChat" data-en-href="https://boanlab.github.io/KloudChat/en" target="_blank" rel="noopener" data-en="KloudChat manual ↗">KloudChat 매뉴얼 ↗</a><a href="https://boanlab.github.io/gShare" data-en-href="https://boanlab.github.io/gShare/en" target="_blank" rel="noopener" data-en="gShare manual ↗">gShare 매뉴얼 ↗</a></div>
+    </div>
+    <div class="fbot">
+      <span>© 2026 KloudZone · BoanLab @ DKU</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>

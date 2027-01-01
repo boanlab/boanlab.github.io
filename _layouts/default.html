@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-{% capture t %}{% if page.title %}{{ page.title }} | {{ site.title }}{% else %}{{ site.title }} | {{ site.tagline }}{% endif %}{% endcapture %}
+{% if page.brand == "solid" %}{% assign nav = site.data.solid_nav %}{% else %}{% assign nav = site.data.nav %}{% endif %}{% capture t %}{% if page.hero %}{{ page.title }}{% elsif page.brand == "solid" %}{{ page.title }} | SOLID Cloud{% elsif page.title %}{{ page.title }} | {{ site.title }}{% else %}{{ site.title }} | {{ site.tagline }}{% endif %}{% endcapture %}
 <title>{{ t }}</title>
 <meta name="description" content="{{ page.description | default: site.description | escape }}">
 <link rel="canonical" href="{{ page.url | absolute_url }}">
@@ -18,17 +18,17 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 </head>
-<body>
+<body{% if page.brand %} class="{{ page.brand }}"{% endif %}>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <div class="wrap">
-    <a class="logo" href="{{ '/' | relative_url }}"><img src="{{ '/assets/img/logo.png' | relative_url }}" width="640" height="165" alt="BoanLab, Networked Systems and Security Lab"></a>
+    {% if page.brand == "solid" %}<a class="logo word" href="{{ '/solidcloud/' | relative_url }}">SOLID Cloud <small>@ DKU</small></a>{% else %}<a class="logo" href="{{ '/' | relative_url }}"><img src="{{ '/assets/img/logo.png' | relative_url }}" width="640" height="165" alt="BoanLab, Networked Systems and Security Lab"></a>{% endif %}
     <nav id="nav" aria-label="Main">
-      {% for n in site.data.nav %}<a href="{{ n.url | relative_url }}"{% if page.url == n.url or page.parent_url == n.url %} aria-current="page"{% endif %}>{{ n.title }}</a>
-      {% endfor %}<a class="sc-menu" href="{{ '/solid-cloud/' | relative_url }}"{% if page.url == "/solid-cloud/" %} aria-current="page"{% endif %}>SOLID Cloud</a>
+      {% for n in nav %}<a href="{{ n.url | relative_url }}"{% if page.url == n.url or page.parent_url == n.url %} aria-current="page"{% endif %}>{{ n.title }}</a>
+      {% endfor %}{% if page.brand == "solid" %}<a class="sc-menu" href="{{ '/' | relative_url }}">BoanLab</a>{% else %}<a class="sc-menu" href="{{ '/kloudzone/' | relative_url }}">KloudZone</a><a class="sc-menu" href="{{ '/solidcloud/' | relative_url }}">SOLID Cloud</a>{% endif %}
     </nav>
     <div class="tools">
-      <a class="sc" href="{{ '/solid-cloud/' | relative_url }}"{% if page.url == "/solid-cloud/" %} aria-current="page"{% endif %}>SOLID Cloud</a>
+      {% if page.brand == "solid" %}<a class="sc" href="{{ '/' | relative_url }}">BoanLab</a>{% else %}<a class="sc" href="{{ '/kloudzone/' | relative_url }}">KloudZone</a><a class="sc" href="{{ '/solidcloud/' | relative_url }}">SOLID Cloud</a>{% endif %}
       <button id="lang" type="button"><span class="ko" lang="en">EN</span><span class="en" lang="ko">한국어</span></button>
       <button id="theme" type="button" aria-label="Switch between light and dark theme"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
       <button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
@@ -36,15 +36,15 @@
   </div>
 </header>
 <main id="main">
-{% if page.title %}<div class="title"><div class="wrap">{% if page.eyebrow %}<p class="eyebrow">{{ page.eyebrow }}</p>{% endif %}<h1>{% if page.headline %}{% include t.html ko=page.headline_ko en=page.headline %}{% else %}{% include t.html ko=page.title_ko en=page.title %}{% endif %}</h1>{% if page.lead %}<p>{% include t.html ko=page.lead_ko en=page.lead %}</p>{% endif %}</div></div>{% endif %}
+{% if page.title and page.hero != true %}<div class="title"><div class="wrap">{% if page.eyebrow %}<p class="eyebrow">{{ page.eyebrow }}</p>{% endif %}<h1>{% if page.headline %}{% include t.html ko=page.headline_ko en=page.headline %}{% else %}{% include t.html ko=page.title_ko en=page.title %}{% endif %}</h1>{% if page.lead %}<p>{% include t.html ko=page.lead_ko en=page.lead %}</p>{% endif %}</div></div>{% endif %}
 {{ content }}
 </main>
 <footer>
   <div class="wrap">
     <div class="cols">
       <div><strong>{% include t.html ko="네트워크 시스템 및 보안 연구실" en="Networked Systems and Security Lab" %}</strong><p>{% include t.html ko="단국대학교 컴퓨터공학과" en="Dept. of Computer Engineering, Dankook University" %}<br>{% include t.html ko="(16890) 경기도 용인시 수지구 죽전로 152" en="152 Jukjeon-ro, Suji-gu, Yongin-si, Gyeonggi-do, 16890, Republic of Korea" %}</p></div>
-      <div class="two"><h2>Lab</h2>{% for n in site.data.nav %}{% if n.url != "/contact/" %}<a href="{{ n.url | relative_url }}">{{ n.title }}</a>{% endif %}{% endfor %}</div>
-      <div><h2>Platform</h2><a href="https://kloud.zone/">KloudZone</a><a href="{{ '/solid-cloud/' | relative_url }}">SOLID Cloud</a><a href="https://boanlab.github.io/gShare/">SOLID GPU (gShare)</a><a href="https://boanlab.github.io/KloudChat/">SOLID LLM (KloudChat)</a></div>
+      <div class="two"><h2>{% if page.brand == "solid" %}SOLID Cloud{% else %}Lab{% endif %}</h2>{% for n in nav %}{% if n.url != "/contact/" %}<a href="{{ n.url | relative_url }}">{{ n.title }}</a>{% endif %}{% endfor %}</div>
+      <div><h2>Platform</h2><a href="{{ '/kloudzone/' | relative_url }}">KloudZone</a><a href="{{ '/solidcloud/' | relative_url }}">SOLID Cloud</a><a href="https://boanlab.github.io/gShare/">SOLID GPU (gShare)</a><a href="https://boanlab.github.io/KloudChat/">SOLID LLM (KloudChat)</a></div>
       <div><h2>Contact</h2><a href="{{ '/contact/' | relative_url }}">{% include t.html ko="모집 안내" en="Join Us" %}</a><a href="mailto:{{ site.email }}">{{ site.email }}</a><a href="https://github.com/boanlab">github.com/boanlab</a></div>
     </div>
     <p class="copy">BoanLab @ Dankook University</p>

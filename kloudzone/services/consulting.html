@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-en="Assessment &amp; Consulting · KloudZone">보안 진단 & 컨설팅 · KloudZone</title>
+<meta name="description" content="보안 진단 &amp; 컨설팅 — 현황 진단 · 위험 평가 · 이행 로드맵. 지금 어디가 취약한지, 무엇부터 해야 하는지 짚어 드립니다.">
+<link rel="stylesheet" href="../assets/style.css">
+<script>try{var t=localStorage.getItem("kz-theme");if(t)document.documentElement.setAttribute("data-theme",t);var l=localStorage.getItem("kz-lang");if(l==="en")document.documentElement.setAttribute("lang","en");}catch(e){}</script>
+</head>
+<body>
+<script src="../assets/icons.js"></script>
+
+<div class="nav">
+  <div class="inner">
+    <a class="brand" href="../index.html"><span class="mk" aria-hidden="true"></span>KloudZone</a>
+    <nav aria-label="주요 메뉴">
+      <a href="../technology.html">Technology</a>
+      <div class="navitem"><a class="ddtrigger" href="../products.html">Products<span class="caret" aria-hidden="true">▾</span></a><div class="dropdown" role="menu"><div class="ddcols"><div class="ddcol"><h5 data-en="Cloud Division">클라우드 부문</h5><a class="dditem" href="../products/kloudhub.html"><span class="n">KloudHub</span><span class="r" data-en="Multi-cloud management">멀티 클라우드 통합 관리</span></a><a class="dditem" href="../products/kloudview.html"><span class="n">KloudView</span><span class="r" data-en="Infrastructure monitoring">인프라 모니터링 · 운영</span></a><a class="dditem" href="../products/kz-01.html"><span class="n">KZ-01</span><span class="r" data-en="Runtime visibility">런타임 가시성</span></a><a class="dditem" href="../products/kz-02.html"><span class="n">KZ-02</span><span class="r" data-en="Runtime threat prevention">런타임 위협 차단</span></a><a class="dditem" href="../products/kz-03.html"><span class="n">KZ-03</span><span class="r" data-en="Cryptography visibility">암호 사용 현황 가시성</span></a><a class="dditem" href="../products/kz-04.html"><span class="n">KZ-04</span><span class="r" data-en="Zero-downtime crypto migration">무중단 암호 전환 · PQC</span></a></div><div class="ddcol"><h5 data-en="AI Division">AI 부문</h5><a class="dditem" href="../products/kloudchat.html"><span class="n">KloudChat</span><span class="r" data-en="Self-hosted generative AI">자체 호스팅 생성형 AI</span></a><a class="dditem" href="../products/kz-05.html"><span class="n">KZ-05</span><span class="r" data-en="AI agent runtime security">AI 에이전트 런타임 보안</span></a><a class="dditem" href="../products/gshare.html"><span class="n">gShare</span><span class="r" data-en="GPU sharing on Kubernetes">쿠버네티스 GPU 공유</span></a><a class="dditem" href="../products/kz-06.html"><span class="n">KZ-06</span><span class="r" data-en="GPU interference observability">GPU 성능 간섭 관측</span></a></div></div><a class="ddfoot" href="../products.html" data-en="All products →">전체 제품 보기 →</a></div></div>
+      <a href="../services.html" class="on">Services</a>
+      <a href="../use-cases.html">Use Cases</a>
+      <div class="navitem"><a class="ddtrigger" href="../resources.html">Resources<span class="caret" aria-hidden="true">▾</span></a><div class="dropdown one" role="menu"><div class="ddcols"><div class="ddcol"><h5 data-en="Manuals">솔루션 매뉴얼</h5><a class="dditem" href="https://boanlab.github.io/KloudChat" data-en-href="https://boanlab.github.io/KloudChat/en" target="_blank" rel="noopener"><span class="n" data-en="KloudChat manual">KloudChat 매뉴얼</span><span class="r" data-en="Self-hosted generative AI">자체 호스팅 생성형 AI</span></a><a class="dditem" href="https://boanlab.github.io/gShare" data-en-href="https://boanlab.github.io/gShare/en" target="_blank" rel="noopener"><span class="n" data-en="gShare manual">gShare 매뉴얼</span><span class="r" data-en="GPU sharing on Kubernetes">쿠버네티스 GPU 공유</span></a></div></div><a class="ddfoot" href="../resources.html" data-en="All resources →">자료실 전체 보기 →</a></div></div>
+      <div class="navitem"><a class="ddtrigger" href="../about.html">About Us<span class="caret" aria-hidden="true">▾</span></a><div class="dropdown one" role="menu"><div class="ddcols"><div class="ddcol"><h5 data-en="About KloudZone">KloudZone 소개</h5><a class="dditem" href="../about.html"><span class="n">About Us</span><span class="r" data-en="Who we are">팀 소개</span></a><a class="dditem" href="../leadership.html"><span class="n">Leadership</span><span class="r" data-en="Who owns what">전체·제품별 책임자</span></a><a class="dditem" href="../careers.html"><span class="n">Careers</span><span class="r" data-en="Join the team">함께할 사람을 찾습니다</span></a></div></div></div></div>
+    </nav>
+    <div class="right">
+      <button class="themebtn" id="langbtn" type="button" aria-label="언어 전환 / language">EN</button>
+      <button class="themebtn" id="themebtn" type="button" aria-label="테마 전환">◐</button>
+      <button class="themebtn menubtn" id="menubtn" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobilemenu">☰</button>
+    </div>
+  </div>
+  <nav class="mobilemenu" id="mobilemenu" aria-label="모바일 메뉴">
+    <a href="../technology.html">Technology</a>
+    <a href="../products.html">Products</a>
+    <a href="../services.html" class="on">Services</a>
+    <a href="../use-cases.html">Use Cases</a>
+    <a href="../resources.html">Resources</a>
+    <a class="mmsub" href="https://boanlab.github.io/KloudChat" data-en-href="https://boanlab.github.io/KloudChat/en" target="_blank" rel="noopener" data-en="KloudChat manual ↗">KloudChat 매뉴얼 ↗</a>
+    <a class="mmsub" href="https://boanlab.github.io/gShare" data-en-href="https://boanlab.github.io/gShare/en" target="_blank" rel="noopener" data-en="gShare manual ↗">gShare 매뉴얼 ↗</a>
+    <a href="../about.html">About Us</a>
+    <a class="mmsub" href="../leadership.html">리더십</a>
+    <a class="mmsub" href="../careers.html">채용</a>
+  </nav>
+</div>
+
+<main id="app">
+<div class="page active" id="page-service">
+  <div class="phero s">
+    <div class="wrap">
+      <a class="back" href="../services.html" data-en="&larr; All services">&larr; 전체 서비스</a>
+      <div class="pd-top">
+        <span class="bico"><svg class="ic"><use href="#ic-consult"/></svg></span>
+        <div>
+          <div class="dom"><span class="sw"></span><span>Services · Consulting</span></div>
+          <h1 data-en="Assessment &amp; Consulting">보안 진단 & 컨설팅</h1>
+        </div>
+      </div>
+      <div class="tl" data-en="We pinpoint where you’re exposed and what to&nbsp;do first.">지금 어디가 취약한지, 무엇부터 해야 하는지 짚어 드립니다.</div>
+    </div>
+  </div>
+  <div class="pbody">
+    <div class="wrap">
+      <div class="pap">
+        <div class="pblock reveal"><div class="h" data-en="Why it matters">왜 필요한가</div><p data-en="Security budgets are always limited. Buy tools without knowing what’s truly risky, and you spend money while the real gaps stay open.">보안 예산은 늘 한정돼 있습니다. 무엇이 정말 위험한지 모른&nbsp;채 도구부터 들이면, 돈은 쓰고도 정작 중요한 구멍은 그대로 남습니다.</p></div>
+        <div class="pblock reveal"><div class="h" data-en="How it works">어떻게 진행하나</div><p data-en="We assess your cloud and AI environment by&nbsp;actual behavior, prioritize the risks, and build a&nbsp;realistic roadmap together.">클라우드·AI 환경을 실제 동작을 기준으로 진단하고, 위험을 우선순위로 정리해 현실적인 이행 로드맵을 함께 세웁니다.</p></div>
+      </div>
+      <div class="feat"><div class="fitem reveal"><b data-en="<span class=&quot;fn&quot;>01</span>Current-state assessment"><span class="fn">01</span>현황 진단</b><span data-en="Rate risk by&nbsp;real execution, config and privilege.">실제 실행·설정·권한을 기준으로 위험을 파악합니다.</span></div><div class="fitem reveal"><b data-en="<span class=&quot;fn&quot;>02</span>Risk prioritization"><span class="fn">02</span>위험 우선순위</b><span data-en="Decide what to&nbsp;tackle first with limited resources.">한정된 자원으로 무엇부터 할지 정합니다.</span></div><div class="fitem reveal"><b data-en="<span class=&quot;fn&quot;>03</span>Roadmap"><span class="fn">03</span>이행 로드맵</b><span data-en="Build a&nbsp;step-by-step plan together.">단계별 실행 계획을 함께 세웁니다.</span></div><div class="fitem reveal"><b data-en="<span class=&quot;fn&quot;>04</span>Non-intrusive"><span class="fn">04</span>비침투 진단</b><span data-en="Assess without stopping the service.">서비스를 멈추지 않고 현황을 파악합니다.</span></div></div>
+      <div class="related"><span class="rlabel" data-en="See also">함께 보기</span><a class="rchip" href="../products/kz-01.html"><svg class="ic"><use href="#ic-observe"/></svg>KZ-01</a><a class="rchip" href="../products/kz-03.html"><svg class="ic"><use href="#ic-scan"/></svg>KZ-03</a></div>
+    </div>
+  </div>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div class="fbrand">
+        <a class="brand" href="../index.html"><span class="mk" aria-hidden="true"></span>KloudZone</a>
+        <p data-en="Secure cloud and AI, with zero downtime.">클라우드와 AI를, 중단 없이 안전하게.</p>
+        <div class="fnav"><a href="../technology.html">Technology</a><a href="../products.html">Products</a><a href="../services.html">Services</a><a href="../use-cases.html">Use Cases</a><a href="../resources.html">Resources</a><a href="../about.html">About Us</a><a href="../leadership.html">Leadership</a><a href="../careers.html">Careers</a></div>
+      </div>
+      <div><h4 data-en="Cloud Division">클라우드 부문</h4><a href="../products/kloudhub.html">KloudHub</a><a href="../products/kloudview.html">KloudView</a><a href="../products/kz-01.html">KZ-01</a><a href="../products/kz-02.html">KZ-02</a><a href="../products/kz-03.html">KZ-03</a><a href="../products/kz-04.html">KZ-04</a></div>
+      <div><h4 data-en="AI Division">AI 부문</h4><a href="../products/kloudchat.html">KloudChat</a><a href="../products/kz-05.html">KZ-05</a><a href="../products/gshare.html">gShare</a><a href="../products/kz-06.html">KZ-06</a></div>
+      <div><h4>Resources</h4><a href="https://boanlab.github.io/KloudChat" data-en-href="https://boanlab.github.io/KloudChat/en" target="_blank" rel="noopener" data-en="KloudChat manual ↗">KloudChat 매뉴얼 ↗</a><a href="https://boanlab.github.io/gShare" data-en-href="https://boanlab.github.io/gShare/en" target="_blank" rel="noopener" data-en="gShare manual ↗">gShare 매뉴얼 ↗</a></div>
+    </div>
+    <div class="fbot">
+      <span>© 2026 KloudZone · BoanLab @ DKU</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/site.js"></script>
+</body>
+</html>
