@@ -14,7 +14,7 @@ description: Jaehyun Nam, professor at Dankook University and supervisor of Boan
 
 **{% include t.html ko="연구실" en="Office" %}**<br>{% include t.html ko="제2공학관 517호" en="Room 517, Engineering Building 2" %}
 
-**{% include t.html ko="주소" en="Address" %}**<br>{% include t.html ko="(16890) 경기도 용인시 수지구 죽전로 152" en="152 Jukjeon-ro, Suji-gu, Yongin-si, Gyeonggi-do, 16890, Republic of Korea" %}
+**{% include t.html ko="주소" en="Address" %}**<br>{% include t.html ko="(16890) 경기도 용인시<br>수지구 죽전로 152" en="152 Jukjeon-ro, Suji-gu, Yongin-si,<br>Gyeonggi-do, 16890,<br>Republic of Korea" %}
 
 **{% include t.html ko="전화" en="Phone" %}**<br>[+82-31-8005-3663](tel:+82-31-8005-3663)
 

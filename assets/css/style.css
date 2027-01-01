@@ -5,7 +5,7 @@
 [hidden],html:not([data-lang=en]) .en,html[data-lang=en] .ko{display:none!important}
 html{scroll-padding-top:84px;scroll-behavior:smooth}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.62 "Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;-webkit-font-smoothing:antialiased;word-break:keep-all;overflow-wrap:break-word}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.62 "Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;-webkit-font-smoothing:antialiased;text-wrap:pretty;word-break:keep-all;overflow-wrap:break-word}
 ::selection{background:var(--accent);color:#fff}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit;text-decoration-color:var(--line2);text-underline-offset:4px}
@@ -75,7 +75,7 @@ h3{font-size:1.06rem;line-height:1.45;letter-spacing:-.01em;font-weight:700}
 .final h2{max-width:20ch}.final p{margin-top:18px;color:var(--soft)}.final .go{margin-top:28px}.final p a:not(.btn){color:var(--accent-t)}
 
 .title .wrap{padding-block:clamp(28px,3.6vw,44px)}
-.title h1{font-size:clamp(1.9rem,4.2vw,2.9rem);line-height:1.15;max-width:24ch}.title p:not(.eyebrow){max-width:68ch;margin-top:14px;color:var(--soft);font-size:1.08rem}
+.title h1{font-size:clamp(1.9rem,4.2vw,2.9rem);line-height:1.15;max-width:24ch}.title p:not(.eyebrow){max-width:none;margin-top:14px;color:var(--soft);font-size:1.08rem}
 .jump{display:flex;flex-wrap:wrap;gap:8px;padding-top:24px}
 .jump a{display:inline-flex;align-items:center;min-height:44px;padding:4px 14px;font-size:.92rem;text-decoration:none;background:var(--paper);border:1px solid var(--line2)}.jump a:hover{border-color:currentColor}
 
@@ -117,7 +117,7 @@ h3{font-size:1.06rem;line-height:1.45;letter-spacing:-.01em;font-weight:700}
 .profile aside{font-size:.95rem}.profile aside img{width:100%;border:1px solid var(--line)}.profile aside p+p{margin-top:14px}
 .profile h2,.prose h2{font-size:clamp(1.35rem,2.4vw,1.7rem);margin:52px 0 14px;padding-top:28px;border-top:1px solid var(--line2)}
 .profile h2:first-child{margin-top:0;padding-top:0;border:0}
-.profile p,.prose p{max-width:75ch}.profile p+p,.prose ul+p{margin-top:14px}
+.profile p,.prose p{max-width:115ch}.profile p+p,.prose ul+p{margin-top:14px}
 .profile ul ul{margin-top:0;color:var(--soft)}.profile li+li{margin-top:12px}.profile li li+li{margin-top:0}
 .rows{margin-top:18px;border:1px solid var(--line)}
 .rows li{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:4px 32px;padding:18px 24px;background:var(--paper)}
@@ -181,6 +181,7 @@ footer .wrap{padding-block:36px 20px}.copy{margin-top:24px;padding-top:14px}
 .people{grid-template-columns:repeat(7,minmax(0,1fr))}
 .cols .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-content:start;gap:0 16px}.two h2{grid-column:1/-1}.cols a{padding:3px 0}
 @media(min-width:480px){.btn{white-space:nowrap;flex:none}}
+h3,.hero .sub,.band .sub,.title p,.cards p,.news li,.photos p,.pub p,.rows p,.byyear li,.prose>p,.fold>p,.fold li,.topic li,.profile p,footer p{text-wrap:balance}
 @media(max-width:1040px){
   .tools #menu{display:inline-flex}.top .wrap{flex-wrap:wrap}
   #nav{display:none;order:3;width:100%;flex-direction:column;gap:0;padding-bottom:12px}#nav.open{display:flex}
