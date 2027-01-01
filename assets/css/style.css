@@ -220,3 +220,4 @@ h3,.hero .sub,.band .sub,.title p,.cards p,.news li,.photos p,.pub p,.rows p,.by
 .links li{padding:0}.links a{display:block;height:100%;padding:24px;text-decoration:none}.links a:hover{background:var(--panel)}.links a:hover h3{color:var(--accent-t)}.links .step{font-family:inherit;font-weight:700;color:var(--accent-t)}
 .feat.plain .dots{margin-top:0}
 .more-feats{margin-top:44px}
+.uses{margin-top:20px}.uses li{grid-template-columns:minmax(0,1fr) minmax(0,1.7fr) 120px;align-items:center;gap:6px 28px}.uses p{margin:0}.uses .more{justify-self:start}.btns+.note{margin-top:20px}@media(max-width:820px){.uses li{grid-template-columns:minmax(0,1fr)}.uses .more{justify-self:start}}

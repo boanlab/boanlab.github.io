@@ -23,10 +23,21 @@ description: 단국대학교 학생들을 위한 클라우드와 AI 플랫폼. S
   </ul>
 </div></section>
 <section class="band"><div class="wrap">
-  <h2>{% include t.html ko="소개" en="Overview" %}</h2>
-  <ul class="dots">
-    <li>{% include t.html ko="SOLID Cloud Center(전기, 공조, 방재, 시설, 보안 등이 갖춰진 물리적인 서버룸) 구축" en="Built the SOLID Cloud Center, a physical server room with power, cooling, disaster prevention, facilities, and security" %}</li>
-    <li>{% include t.html ko="서버·스토리지·네트워크 등 클라우드 인프라를 직접 구성하여 AWS, GCP, Azure와 유사한 환경 제공" en="Provides an environment similar to AWS, GCP, and Azure on our own servers, storage, and network" %}</li>
-    <li>{% include t.html ko="학생들이 가상머신, 쿠버네티스 클러스터 등을 자유롭게 활용할 수 있는 사설 클라우드 플랫폼 운영" en="Operates a private cloud platform where students can freely use virtual machines, Kubernetes clusters, and more" %}</li>
+  <h2>{% include t.html ko="이럴 때 쓰세요" en="When to Use It" %}</h2>
+  <ul class="rows uses">
+    <li><h3>{% include t.html ko="수업 실습 환경이 필요할 때" en="You need an environment for class" %}</h3><p>{% include t.html ko="내 컴퓨터에 설치하지 않고, 가상머신에서 리눅스와 프로그래밍을 실습합니다." en="Practice Linux and programming in a virtual machine, with nothing to install on your own computer." %}</p><a class="more" href="{{ '/solidcloud/cloud/' | relative_url }}">SOLID Cloud</a></li>
+    <li><h3>{% include t.html ko="팀 프로젝트 서버가 필요할 때" en="Your team needs a server" %}</h3><p>{% include t.html ko="캡스톤이나 팀 프로젝트에서 팀원의 가상머신끼리 연결해 서비스를 만듭니다." en="Connect your teammates’ virtual machines and build a service for a capstone or team project." %}</p><a class="more" href="{{ '/solidcloud/cloud/' | relative_url }}">SOLID Cloud</a></li>
+    <li><h3>{% include t.html ko="자료를 정리하고 발표를 준비할 때" en="You are preparing a report or a talk" %}</h3><p>{% include t.html ko="자료를 올려 질문하고, 보고서와 발표자료의 초안을 만듭니다." en="Ask questions about your files and draft reports and slides." %}</p><a class="more" href="{{ '/solidcloud/llm/' | relative_url }}">SOLID LLM</a></li>
+    <li><h3>{% include t.html ko="모델을 학습시킬 GPU가 필요할 때" en="You need a GPU to train a model" %}</h3><p>{% include t.html ko="필요한 크기의 GPU를 골라 Jupyter나 VS Code로 바로 시작합니다." en="Pick the GPU size you need and start right away in Jupyter or VS Code." %}</p><a class="more" href="{{ '/solidcloud/gpu/' | relative_url }}">SOLID GPU</a></li>
   </ul>
+</div></section>
+<section class="band"><div class="wrap">
+  <h2>{% include t.html ko="시작하기" en="Getting Started" %}</h2>
+  <ul class="cards three-up steps">
+    <li class="o"><p class="step"><i>1</i>Choose</p><h3>{% include t.html ko="서비스를 고릅니다" en="Choose a Service" %}</h3><p>{% include t.html ko="서버가 필요하면 Cloud, 글과 자료는 LLM, 모델 학습은 GPU입니다." en="Cloud for servers, LLM for writing and files, GPU for training models." %}</p></li>
+    <li class="o"><p class="step"><i>2</i>Read</p><h3>{% include t.html ko="설명서를 따라 합니다" en="Follow the Guide" %}</h3><p>{% include t.html ko="접속부터 첫 사용까지 서비스별 설명서에 정리되어 있습니다." en="Each service has a guide that covers how to connect and get going." %}</p></li>
+    <li class="o"><p class="step"><i>3</i>Ask</p><h3>{% include t.html ko="막히면 물어봅니다" en="Ask When You Are Stuck" %}</h3><p>{% include t.html ko="문의와 장애 신고는 Slack 채널에서 받습니다." en="Send questions and problem reports to the Slack channel." %}</p></li>
+  </ul>
+  <p class="btns after"><a class="btn" href="{{ '/solidcloud/support/' | relative_url }}">{% include t.html ko="설명서와 문의" en="Guides and Help" %}</a></p>
+  <p class="note">{% include t.html ko="SOLID Cloud는 전기, 공조, 방재, 보안을 갖춘 SOLID Cloud Center의 자체 서버, 스토리지, 네트워크에서 운영됩니다." en="SOLID Cloud runs on our own servers, storage, and network in the SOLID Cloud Center, a server room with dedicated power, cooling, disaster prevention, and security." %}</p>
 </div></section>

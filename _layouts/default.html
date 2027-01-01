@@ -44,8 +44,10 @@
     <div class="cols">
       <div><strong>{% include t.html ko="네트워크 시스템 및 보안 연구실" en="Networked Systems and Security Lab" %}</strong><p>{% include t.html ko="단국대학교 컴퓨터공학과" en="Dept. of Computer Engineering, Dankook University" %}<br>{% include t.html ko="(16890) 경기도 용인시 수지구 죽전로 152" en="152 Jukjeon-ro, Suji-gu, Yongin-si, Gyeonggi-do, 16890, Republic of Korea" %}</p></div>
       <div class="two"><h2>{% if page.brand == "solid" %}SOLID Cloud 3.0{% else %}Lab{% endif %}</h2>{% for n in nav %}{% if n.url != "/contact/" %}<a href="{{ n.url | relative_url }}">{{ n.title }}</a>{% endif %}{% endfor %}</div>
-      <div><h2>Platform</h2><a href="{{ '/kloudzone/' | relative_url }}">KloudZone</a><a href="{{ '/solidcloud/' | relative_url }}">SOLID Cloud</a><a href="https://boanlab.github.io/gShare/">SOLID GPU (gShare)</a><a href="https://boanlab.github.io/KloudChat/">SOLID LLM (KloudChat)</a></div>
-      <div><h2>Contact</h2><a href="{{ '/contact/' | relative_url }}">{% include t.html ko="모집 안내" en="Join Us" %}</a><a href="mailto:{{ site.email }}">{{ site.email }}</a><a href="https://github.com/boanlab">github.com/boanlab</a></div>
+      {% if page.brand == "solid" %}<div><h2>Help</h2><a href="{{ '/solidcloud/support/' | relative_url }}">{% include t.html ko="설명서와 문의" en="Guides and Help" %}</a><a href="https://bit.ly/solid-slack">{% include t.html ko="Slack 채널" en="Slack Channel" %}</a></div>
+      <div><h2>Operated by</h2><a href="{{ '/' | relative_url }}">BoanLab</a><a href="mailto:{{ site.email }}">{{ site.email }}</a></div>
+      {% else %}<div><h2>Platform</h2><a href="{{ '/kloudzone/' | relative_url }}">KloudZone</a><a href="{{ '/solidcloud/' | relative_url }}">SOLID Cloud</a><a href="https://boanlab.github.io/gShare/">SOLID GPU (gShare)</a><a href="https://boanlab.github.io/KloudChat/">SOLID LLM (KloudChat)</a></div>
+      <div><h2>Contact</h2><a href="{{ '/contact/' | relative_url }}">{% include t.html ko="모집 안내" en="Join Us" %}</a><a href="mailto:{{ site.email }}">{{ site.email }}</a><a href="https://github.com/boanlab">github.com/boanlab</a></div>{% endif %}
     </div>
     <p class="copy">BoanLab @ Dankook University</p>
   </div>
