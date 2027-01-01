@@ -21,6 +21,6 @@ description: Members of the Networked Systems and Security Lab at Dankook Univer
   </div>
 </section>
 {% for g in site.data.members %}{% if g.people.size > 0 %}<section class="group"><h2>{% include t.html ko=g.group_ko en=g.group %}</h2>
-  <ul class="people">{% for m in g.people %}<li><img loading="lazy" src="{{ '/assets/img/members/' | append: m.photo | relative_url }}" alt="{{ m.name }}"><h3>{% include t.html ko=m.name_ko en=m.name %}</h3><p>{% include t.html ko=m.note_ko en=m.note %}</p></li>{% endfor %}</ul>
+  <ul class="people">{% for m in g.people %}<li><img loading="lazy" src="{{ '/assets/img/members/' | append: m.photo | relative_url }}" alt="{{ m.name }}"><h3>{% include t.html ko=m.name_ko en=m.name %}</h3><p>{{ m.note }}</p></li>{% endfor %}</ul>
 </section>{% endif %}{% endfor %}
 </div>

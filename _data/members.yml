@@ -17,6 +17,6 @@
 - group: Alumni
   group_ko: 졸업생
   people:
-    - { name: Hyunjong Moon, name_ko: 문현종, note: Theori, note_ko: 티오리, photo: hyunjong-moon.webp }
+    - { name: Hyunjong Moon, name_ko: 문현종, note: "Theori, Inc.", photo: hyunjong-moon.webp }
     - { name: Jisu Kim, name_ko: 김지수, note: MegazoneCloud, photo: jisu-kim.webp }
     - { name: Juyong Shin, name_ko: 신주용, note: KT Sports, photo: juyong-shin.webp }
