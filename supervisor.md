@@ -1,12 +1,12 @@
 ---
 title: Jaehyun Nam, Ph.D.
 title_ko: 남재현 교수
-lead_ko: 단국대학교 컴퓨터공학과 조교수
-lead: Assistant Professor, Dept. of Computer Engineering, Dankook University
+lead_ko: 단국대학교 AI융합대학 컴퓨터공학과 교수
+lead: Professor, Dept. of Computer Engineering, College of AI Convergence, Dankook University
 eyebrow: Supervisor
 permalink: /members/supervisor/
 parent_url: /members/
-description: Jaehyun Nam, assistant professor at Dankook University and supervisor of BoanLab.
+description: Jaehyun Nam, professor at Dankook University and supervisor of BoanLab.
 ---
 <div class="wrap sec profile" markdown="1">
 <aside markdown="1">
@@ -24,7 +24,7 @@ description: Jaehyun Nam, assistant professor at Dankook University and supervis
 
 ## Short biography
 
-Jaehyun Nam is an assistant professor in Department of Computer Engineering, College of SW Convergence, Dankook University. He is also maintaining a CNCF sandbox project, [KubeArmor](https://github.com/kubearmor/KubeArmor). He received his Ph.D. in School of Computing (advisor, Professor Seungwon Shin) from KAIST. He previously received his B.S. in Computer Science and Engineering from Sogang University and his M.S. in Graduate School of Information Security (advisor, Professor KyoungSoo Park) from KAIST. Before joining Dankook University, he was a principal scientist at AccuKnox and designed various security solutions for today’s cloud and edge computing systems.
+Jaehyun Nam is a professor in the Department of Computer Engineering, College of AI Convergence, Dankook University. He is also maintaining a CNCF sandbox project, [KubeArmor](https://github.com/kubearmor/KubeArmor). He received his Ph.D. in School of Computing (advisor, Professor Seungwon Shin) from KAIST. He previously received his B.S. in Computer Science and Engineering from Sogang University and his M.S. in Graduate School of Information Security (advisor, Professor KyoungSoo Park) from KAIST. Before joining Dankook University, he was a principal scientist at AccuKnox and designed various security solutions for today’s cloud and edge computing systems.
 
 ## Research interests
 
@@ -95,7 +95,7 @@ See the [publication list](/publications/).
 
 ## 소개
 
-남재현 교수는 단국대학교 SW융합대학 컴퓨터공학과 조교수이며, CNCF 샌드박스 프로젝트인 [KubeArmor](https://github.com/kubearmor/KubeArmor)의 메인테이너로도 활동하고 있습니다. 서강대학교에서 컴퓨터공학 학사, KAIST 정보보호대학원에서 석사(지도교수 박경수), KAIST 전산학부에서 박사(지도교수 신승원) 학위를 받았습니다. 단국대학교 부임 전에는 AccuKnox에서 수석 연구원(Principal Scientist)으로 클라우드와 엣지 컴퓨팅 시스템을 위한 다양한 보안 솔루션을 설계했습니다.
+남재현 교수는 단국대학교 AI융합대학 컴퓨터공학과 교수이며, CNCF 샌드박스 프로젝트인 [KubeArmor](https://github.com/kubearmor/KubeArmor)의 메인테이너로도 활동하고 있습니다. 서강대학교에서 컴퓨터공학 학사, KAIST 정보보호대학원에서 석사(지도교수 박경수), KAIST 전산학부에서 박사(지도교수 신승원) 학위를 받았습니다. 단국대학교 부임 전에는 AccuKnox에서 수석 연구원(Principal Scientist)으로 클라우드와 엣지 컴퓨팅 시스템을 위한 다양한 보안 솔루션을 설계했습니다.
 
 ## 연구 관심 분야
 
