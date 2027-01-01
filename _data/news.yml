@@ -1,4 +1,10 @@
 # 새 소식은 맨 위에 추가하세요.
+- date: 2026-11
+  text: "한국정보처리학회가 주관한 'Annual Conference of KIPS (ACK) 2026'에서 우수논문상 2건, 은상, 동상 수상"
+  text_en: "Two Outstanding Paper Awards, a Silver Prize, and a Bronze Prize at the Annual Conference of KIPS (ACK) 2026"
+- date: 2026-06
+  text: "한국정보과학회가 주관한 'Korea Computer Congress (KCC) 2026'에서 우수발표논문상 수상"
+  text_en: "Outstanding Presentation Award at the Korea Computer Congress (KCC) 2026, hosted by KIISE"
 - date: 2025-12
   text: "한국정보보호학회가 주관한 'MobiSec 2025'에서 Best Poster Award 수상"
   text_en: "Best Poster Award at MobiSec 2025, hosted by KIISC"
