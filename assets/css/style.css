@@ -144,7 +144,6 @@ footer h2{font:.8rem/1.5 var(--mono);letter-spacing:.06em;color:var(--faint);mar
 .say{font-size:clamp(1.6rem,3.6vw,2.5rem);line-height:1.3;max-width:none}
 .steps .step{display:flex;align-items:center;gap:12px;margin:0 0 16px;font:.85rem var(--mono);color:var(--c)}
 .steps i{display:grid;place-items:center;width:36px;height:36px;border:1.5px solid;border-radius:50%;font-style:normal;font-weight:700}
-.cards .who{margin-top:16px;font:.8rem/1.6 var(--mono);color:var(--faint)}
 .layers{display:grid;gap:12px;margin-top:36px}
 .layer{display:grid;grid-template-columns:130px minmax(0,1fr);gap:16px}
 .side{align-self:center;font-size:.9rem;color:var(--soft)}.side b{display:block;font:700 .85rem var(--mono);color:var(--ink)}
