@@ -42,7 +42,7 @@ See the [publication list](/publications/).
   - Advisor: KyoungSoo Park
 - **B.S. in Computer Science and Engineering**, Sogang University, Seoul, Korea
 
-<details class="fold" markdown="1">
+<details class="fold" markdown="1" open>
 <summary>Experience</summary>
 
 - **Principal Scientist, AccuKnox** (Jul 2020 – Aug 2022)
@@ -69,7 +69,7 @@ See the [publication list](/publications/).
 
 </details>
 
-<details class="fold" markdown="1">
+<details class="fold" markdown="1" open>
 <summary>Honors and awards</summary>
 
 - **President Award of National Information Society Agency (NIA)** (Nov 2025)
@@ -120,7 +120,7 @@ See the [publication list](/publications/).
   - 지도교수: 박경수
 - **학사, 컴퓨터공학**, 서강대학교
 
-<details class="fold" markdown="1">
+<details class="fold" markdown="1" open>
 <summary>경력</summary>
 
 - **Principal Scientist, AccuKnox** (2020.07 – 2022.08)
@@ -147,7 +147,7 @@ See the [publication list](/publications/).
 
 </details>
 
-<details class="fold" markdown="1">
+<details class="fold" markdown="1" open>
 <summary>수상</summary>
 
 - **한국지능정보사회진흥원(NIA) 원장상** (2025.11)
